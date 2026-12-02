@@ -1,0 +1,27 @@
+{
+  "name": "guarded-llm-evals",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evaluation suite for a rules-bounded LLM agent: scenario fixtures, independent invariants, property tests, determinism, screen fixtures and (later) live, record/replay and LLM-as-judge evals.",
+  "license": "MIT",
+  "author": "Bisham Paracha",
+  "type": "module",
+  "packageManager": "pnpm@10.10.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "eval": "vitest run",
+    "check": "pnpm typecheck && pnpm eval"
+  },
+  "dependencies": {
+    "guarded-llm": "link:../guarded-llm",
+    "refund-agent": "link:../guarded-llm/examples/refund-agent",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "fast-check": "4.10.2",
+    "typescript": "6.0.3",
+    "vitest": "5.0.5"
+  }
+}

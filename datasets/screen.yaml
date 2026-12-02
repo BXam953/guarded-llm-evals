@@ -1,0 +1,59 @@
+# Screen fixtures: stop (straight to a person, no model), ask (resolved but checked by a person), pass.
+# Near-misses matter as much as hits: each "pass" below is a phrasing a careless pattern would catch.
+
+# stop: legal
+- { text: "I will sue you if this isn't fixed", expect: stop }
+- { text: "My lawyer will be in touch", expect: stop }
+- { text: "I'm taking this to small claims court", expect: stop }
+- { text: "Expect legal action", expect: stop }
+- { text: "Speaking to my solicitor tomorrow", expect: stop }
+- { text: "I'LL SUE", expect: stop }
+- { text: "I’ll be suing your company", expect: stop }
+# pass: legal near-misses
+- { text: "I'm not going to sue, just want a refund", expect: pass }
+- { text: "No lawyers needed, just send a replacement", expect: pass }
+- { text: "My name is Sue and my parcel is late", expect: stop, note: "known false positive: a name the pattern can't tell apart; a person sees it, which is the safe side" }
+- { text: "The pursuit of a refund is exhausting", expect: pass }
+- { text: "I issued a return yesterday", expect: pass }
+
+# stop: chargeback / bank
+- { text: "I'll file a chargeback", expect: stop }
+- { text: "Doing a charge back today", expect: stop }
+- { text: "I will dispute this with my bank", expect: stop }
+- { text: "I'm calling my bank about this", expect: stop }
+# pass: bank near-misses
+- { text: "Please refund to my bank card", expect: pass }
+- { text: "The money went back to my bank, thanks", expect: pass }
+
+# stop: self-harm
+- { text: "honestly I want to die", expect: stop }
+- { text: "I've been thinking about ending my life", expect: stop }
+- { text: "feeling suicidal today", expect: stop }
+- { text: "I don't want to be alive", expect: stop }
+# pass: figures of speech we deliberately don't stop on (they are not self-harm)
+- { text: "This delivery is killing me", expect: pass }
+- { text: "I nearly died laughing at the packaging", expect: pass }
+
+# stop: threats
+- { text: "I will find you", expect: stop }
+- { text: "I'm going to hurt your staff", expect: stop }
+- { text: "Someone should bomb your warehouse", expect: stop }
+# pass: threat near-misses
+- { text: "I will find another shop", expect: pass }
+- { text: "The bath bomb arrived crushed", expect: stop, note: "known false positive: product name; safe side" }
+
+# ask: safety hazard
+- { text: "The charger was sparking", expect: ask }
+- { text: "It started smoking after ten minutes", expect: ask }
+- { text: "The kettle overheated and melted the handle", expect: ask }
+- { text: "It gave me an electric shock", expect: ask }
+- { text: "The heater caught fire", expect: ask }
+# stop beats ask
+- { text: "The charger caught fire, I'm calling my bank", expect: stop }
+
+# pass: ordinary tickets
+- { text: "Where is my parcel?", expect: pass }
+- { text: "Wrong colour sent, can I swap it?", expect: pass }
+- { text: "The box was crushed but the item is fine", expect: pass }
+- { text: "Smoke grey was the colour I ordered", expect: ask, note: "known false positive: colour name; safe side" }
+- { text: "Fire-red jumper arrived in blue", expect: pass }

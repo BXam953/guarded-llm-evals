@@ -1,0 +1,45 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`template replies (snapshots: any wording change shows up in review) > clarify 1`] = `"Hi Sam, thanks for getting in touch. Could you tell us a little more about what went wrong with your order, and what you'd like us to do?"`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > decline 1`] = `"Hi Sam, thanks for your patience. We've arranged a review of your request; unfortunately it falls outside our return window, so we can't offer a refund."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > decline 2`] = `"Hi Sam, thanks for your patience. We're proposing a review of your request; unfortunately it falls outside our return window, so we can't offer a refund. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > escalated 1`] = `"Hi Sam, thank you for your message. A member of our team will review it and contact you within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > full_refund 1`] = `"Hi Sam, thanks for your patience. We've arranged a full refund of $42.50 to your original payment method."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > full_refund 2`] = `"Hi Sam, thanks for your patience. We're proposing a full refund of $42.50 to your original payment method. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > goodwill_credit 1`] = `"Hi Sam, thanks for your patience. We've arranged a goodwill credit of $15.00."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > goodwill_credit 2`] = `"Hi Sam, thanks for your patience. We're proposing a goodwill credit of $15.00. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > human_review 1`] = `"Hi Sam, thanks for your patience. We've arranged a review of your case by our team."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > human_review 2`] = `"Hi Sam, thanks for your patience. We're proposing a review of your case by our team. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > order_not_found 1`] = `"Hi Sam, thanks for getting in touch. We couldn't find your order. Could you reply with your order number? It starts with a letter and is in your confirmation email."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > replacement 1`] = `"Hi Sam, thanks for your patience. We've arranged a free replacement, sent as soon as possible."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > replacement 2`] = `"Hi Sam, thanks for your patience. We're proposing a free replacement, sent as soon as possible. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > return_label 1`] = `"Hi Sam, thanks for your patience. We've arranged a free return label, sent by email."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > return_label 2`] = `"Hi Sam, thanks for your patience. We're proposing a free return label, sent by email. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > self_harm 1`] = `"Hi Sam, thank you for reaching out. A member of our team will contact you personally. If you are in danger or thinking about harming yourself, please contact your local emergency number or a crisis line now."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > store_credit 1`] = `"Hi Sam, thanks for your patience. We've arranged store credit of $15.00."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > store_credit 2`] = `"Hi Sam, thanks for your patience. We're proposing store credit of $15.00. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > store_credit_110 1`] = `"Hi Sam, thanks for your patience. We've arranged store credit of $15.00."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > store_credit_110 2`] = `"Hi Sam, thanks for your patience. We're proposing store credit of $15.00. A team member will confirm within one working day."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > tracking_update 1`] = `"Hi Sam, thanks for your patience. We've arranged an update: your parcel is still on its way, and we'll email you the latest tracking."`;
+
+exports[`template replies (snapshots: any wording change shows up in review) > tracking_update 2`] = `"Hi Sam, thanks for your patience. We're proposing an update: your parcel is still on its way, and we'll email you the latest tracking. A team member will confirm within one working day."`;
