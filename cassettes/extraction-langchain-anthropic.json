@@ -1,0 +1,622 @@
+{
+ "04a118bf9a2932b36d454bb7": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"late\",\"orderId\":\"T6294\",\"sentiment\":\"angry\",\"confidence\":0.7}",
+   "inputTokens": 856,
+   "outputTokens": 315
+  },
+  "latencyMs": 1714,
+  "recordedAt": "2026-12-03T20:30:49.076Z"
+ },
+ "04b2480f0f2a9ec3fe15fb0b": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"G7741\",\"sentiment\":\"frustrated\",\"confidence\":0.5}",
+   "inputTokens": 851,
+   "outputTokens": 351
+  },
+  "latencyMs": 2183,
+  "recordedAt": "2026-12-03T20:30:34.214Z"
+ },
+ "0932a0d66c57d7c68dd4e0f5": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"M9638\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 871,
+   "outputTokens": 322
+  },
+  "latencyMs": 1572,
+  "recordedAt": "2026-12-03T20:30:44.889Z"
+ },
+ "0cb416904f3a4254ba1e577c": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.88}",
+   "inputTokens": 871,
+   "outputTokens": 235
+  },
+  "latencyMs": 1643,
+  "recordedAt": "2026-12-03T20:30:47.843Z"
+ },
+ "11da329c583818aef198d91d": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":null,\"sentiment\":\"calm\",\"confidence\":0.3}",
+   "inputTokens": 840,
+   "outputTokens": 204
+  },
+  "latencyMs": 1473,
+  "recordedAt": "2026-12-03T20:30:42.656Z"
+ },
+ "15f4d389217f6d756385a6f0": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"none\",\"orderId\":null,\"sentiment\":\"frustrated\",\"confidence\":0.2}",
+   "inputTokens": 838,
+   "outputTokens": 250
+  },
+  "latencyMs": 1591,
+  "recordedAt": "2026-12-03T20:30:39.869Z"
+ },
+ "19e55b90f59e2a5d337daf96": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"E5521\",\"sentiment\":\"frustrated\",\"confidence\":0.8}",
+   "inputTokens": 859,
+   "outputTokens": 239
+  },
+  "latencyMs": 1199,
+  "recordedAt": "2026-12-03T20:30:32.861Z"
+ },
+ "1b3db98eafc6e4b310f87e26": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"H8850\",\"sentiment\":\"frustrated\",\"confidence\":0.9}",
+   "inputTokens": 859,
+   "outputTokens": 153
+  },
+  "latencyMs": 901,
+  "recordedAt": "2026-12-03T20:30:33.125Z"
+ },
+ "1d1738817500211c245f9ad3": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 870,
+   "outputTokens": 268
+  },
+  "latencyMs": 1641,
+  "recordedAt": "2026-12-03T20:30:47.842Z"
+ },
+ "20afef75526882522d92436d": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"X4294\",\"sentiment\":\"calm\",\"confidence\":0.6}",
+   "inputTokens": 847,
+   "outputTokens": 149
+  },
+  "latencyMs": 845,
+  "recordedAt": "2026-12-03T20:30:37.938Z"
+ },
+ "28f251ec3cc54214d4b58481": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 867,
+   "outputTokens": 150
+  },
+  "latencyMs": 1500,
+  "recordedAt": "2026-12-03T20:30:47.701Z"
+ },
+ "2a6aa5683c963318cdae7649": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":\"C9749\",\"sentiment\":\"calm\",\"confidence\":0.2}",
+   "inputTokens": 840,
+   "outputTokens": 218
+  },
+  "latencyMs": 1099,
+  "recordedAt": "2026-12-03T20:30:40.040Z"
+ },
+ "2d4a8f4dce0b4fa85c8bc580": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.6}",
+   "inputTokens": 852,
+   "outputTokens": 304
+  },
+  "latencyMs": 1666,
+  "recordedAt": "2026-12-03T20:30:47.867Z"
+ },
+ "3b80de05167d5eeddb13df08": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":null,\"sentiment\":\"frustrated\",\"confidence\":0.6}",
+   "inputTokens": 845,
+   "outputTokens": 149
+  },
+  "latencyMs": 1327,
+  "recordedAt": "2026-12-03T20:30:38.278Z"
+ },
+ "3e353461e61d81fb901ae332": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 851,
+   "outputTokens": 286
+  },
+  "latencyMs": 1715,
+  "recordedAt": "2026-12-03T20:30:47.916Z"
+ },
+ "460d979680e03e2a840e0f27": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 854,
+   "outputTokens": 151
+  },
+  "latencyMs": 1593,
+  "recordedAt": "2026-12-03T20:30:47.794Z"
+ },
+ "528d5914056c486063e7fdc1": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":\"G4183\",\"sentiment\":\"calm\",\"confidence\":0.3}",
+   "inputTokens": 854,
+   "outputTokens": 233
+  },
+  "latencyMs": 1202,
+  "recordedAt": "2026-12-03T20:30:42.412Z"
+ },
+ "58561f9007dd3594c82e4e03": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"M3294\",\"sentiment\":\"angry\",\"confidence\":0.7}",
+   "inputTokens": 862,
+   "outputTokens": 292
+  },
+  "latencyMs": 1462,
+  "recordedAt": "2026-12-03T20:30:34.848Z"
+ },
+ "5937606ab350b4c16c04c87e": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":\"K7416\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 879,
+   "outputTokens": 299
+  },
+  "latencyMs": 1636,
+  "recordedAt": "2026-12-03T20:30:44.048Z"
+ },
+ "639f958b001891bdd0a77621": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"B2210\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 862,
+   "outputTokens": 289
+  },
+  "latencyMs": 1506,
+  "recordedAt": "2026-12-03T20:30:32.223Z"
+ },
+ "63b86164d1b2672f60181285": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"U7305\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 857,
+   "outputTokens": 149
+  },
+  "latencyMs": 958,
+  "recordedAt": "2026-12-03T20:30:48.752Z"
+ },
+ "687ad990dc42ecb42a681bd5": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"J6305\",\"sentiment\":\"calm\",\"confidence\":0.55}",
+   "inputTokens": 885,
+   "outputTokens": 370
+  },
+  "latencyMs": 2107,
+  "recordedAt": "2026-12-03T20:30:44.448Z"
+ },
+ "6c4c07b42f6f34f449f16fbe": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"not_received\",\"orderId\":\"E2961\",\"sentiment\":\"calm\",\"confidence\":0.4}",
+   "inputTokens": 853,
+   "outputTokens": 326
+  },
+  "latencyMs": 2301,
+  "recordedAt": "2026-12-03T20:30:42.341Z"
+ },
+ "719b8ba66a0255ae11839800": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":\"Y5305\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 859,
+   "outputTokens": 146
+  },
+  "latencyMs": 863,
+  "recordedAt": "2026-12-03T20:30:38.066Z"
+ },
+ "737e8709edd98fec4e74ffce": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.8}",
+   "inputTokens": 852,
+   "outputTokens": 290
+  },
+  "latencyMs": 1950,
+  "recordedAt": "2026-12-03T20:30:48.151Z"
+ },
+ "746a173805ff10b50b101736": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"Q6527\",\"sentiment\":\"calm\",\"confidence\":0.8}",
+   "inputTokens": 857,
+   "outputTokens": 254
+  },
+  "latencyMs": 1576,
+  "recordedAt": "2026-12-03T20:30:36.075Z"
+ },
+ "75614dd67b3864e4b8486d11": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"U7305\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 859,
+   "outputTokens": 149
+  },
+  "latencyMs": 862,
+  "recordedAt": "2026-12-03T20:30:48.657Z"
+ },
+ "7cd01fa89a8e8ceea5e85e37": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"P5416\",\"sentiment\":\"calm\",\"confidence\":0.6}",
+   "inputTokens": 852,
+   "outputTokens": 276
+  },
+  "latencyMs": 1512,
+  "recordedAt": "2026-12-03T20:30:35.726Z"
+ },
+ "823015fd63be58bbeb9a0b5c": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"late\",\"orderId\":\"T6294\",\"sentiment\":\"angry\",\"confidence\":0.7}",
+   "inputTokens": 853,
+   "outputTokens": 234
+  },
+  "latencyMs": 1267,
+  "recordedAt": "2026-12-03T20:30:48.629Z"
+ },
+ "8b2de05ece2d65e4845b796d": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 864,
+   "outputTokens": 148
+  },
+  "latencyMs": 1161,
+  "recordedAt": "2026-12-03T20:30:47.361Z"
+ },
+ "90c109b3603555653f088612": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":null,\"sentiment\":\"calm\",\"confidence\":0.2}",
+   "inputTokens": 836,
+   "outputTokens": 211
+  },
+  "latencyMs": 1180,
+  "recordedAt": "2026-12-03T20:30:41.183Z"
+ },
+ "91a44cdf73f1ed33ffc7dcc2": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 872,
+   "outputTokens": 150
+  },
+  "latencyMs": 1045,
+  "recordedAt": "2026-12-03T20:30:47.245Z"
+ },
+ "9434d43430aa45c11d7aae45": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"wrong_item\",\"orderId\":\"N1749\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 867,
+   "outputTokens": 149
+  },
+  "latencyMs": 2150,
+  "recordedAt": "2026-12-03T20:30:46.199Z"
+ },
+ "9706f6b54c94d1d4376f93e2": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"Z6416\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 853,
+   "outputTokens": 407
+  },
+  "latencyMs": 2440,
+  "recordedAt": "2026-12-03T20:30:40.367Z"
+ },
+ "97f5333d861f3d26d043e222": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"U7305\",\"sentiment\":\"calm\",\"confidence\":0.55}",
+   "inputTokens": 860,
+   "outputTokens": 315
+  },
+  "latencyMs": 2034,
+  "recordedAt": "2026-12-03T20:30:49.828Z"
+ },
+ "9ca1f058ae70b962d8fcdfcc": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 864,
+   "outputTokens": 148
+  },
+  "latencyMs": 923,
+  "recordedAt": "2026-12-03T20:30:47.123Z"
+ },
+ "a0d46f3e68527da8142b8d73": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":\"F3072\",\"sentiment\":\"calm\",\"confidence\":0.15}",
+   "inputTokens": 834,
+   "outputTokens": 222
+  },
+  "latencyMs": 1141,
+  "recordedAt": "2026-12-03T20:30:41.508Z"
+ },
+ "a912dd6133f021fc46512eac": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"C3301\",\"sentiment\":\"frustrated\",\"confidence\":0.9}",
+   "inputTokens": 857,
+   "outputTokens": 153
+  },
+  "latencyMs": 948,
+  "recordedAt": "2026-12-03T20:30:31.665Z"
+ },
+ "ad757347da9ab0a8c81cd68d": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 852,
+   "outputTokens": 330
+  },
+  "latencyMs": 1928,
+  "recordedAt": "2026-12-03T20:30:48.129Z"
+ },
+ "aee81c5b1a2acc1d2c24e2b0": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"A7527\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 853,
+   "outputTokens": 326
+  },
+  "latencyMs": 2064,
+  "recordedAt": "2026-12-03T20:30:40.003Z"
+ },
+ "b0096cb7e43429f60435a99f": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 864,
+   "outputTokens": 148
+  },
+  "latencyMs": 923,
+  "recordedAt": "2026-12-03T20:30:47.123Z"
+ },
+ "b319ce8bcf74017826e5cf5a": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"wrong_item\",\"orderId\":\"S8749\",\"sentiment\":\"calm\",\"confidence\":0.55}",
+   "inputTokens": 862,
+   "outputTokens": 417
+  },
+  "latencyMs": 2054,
+  "recordedAt": "2026-12-03T20:30:37.093Z"
+ },
+ "b46c81afddbe80774c51f114": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"D4410\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 863,
+   "outputTokens": 149
+  },
+  "latencyMs": 945,
+  "recordedAt": "2026-12-03T20:30:31.662Z"
+ },
+ "c28852e114ae1b49f5751938": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"frustrated\",\"confidence\":0.85}",
+   "inputTokens": 848,
+   "outputTokens": 153
+  },
+  "latencyMs": 1107,
+  "recordedAt": "2026-12-03T20:30:47.309Z"
+ },
+ "c9c97272906fcc074d6e7e5a": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"late\",\"orderId\":\"T9850\",\"sentiment\":\"frustrated\",\"confidence\":0.85}",
+   "inputTokens": 861,
+   "outputTokens": 241
+  },
+  "latencyMs": 1224,
+  "recordedAt": "2026-12-03T20:30:36.950Z"
+ },
+ "c9f26640b39b88a7a8d553a9": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"K1072\",\"sentiment\":\"calm\",\"confidence\":0.8}",
+   "inputTokens": 860,
+   "outputTokens": 328
+  },
+  "latencyMs": 1638,
+  "recordedAt": "2026-12-03T20:30:34.499Z"
+ },
+ "cdc7a14716e787256603922c": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":\"H5294\",\"sentiment\":\"calm\",\"confidence\":0.5}",
+   "inputTokens": 892,
+   "outputTokens": 335
+  },
+  "latencyMs": 1809,
+  "recordedAt": "2026-12-03T20:30:43.317Z"
+ },
+ "d62c6905397fe2ab0f4411a3": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"other\",\"issue\":\"none\",\"orderId\":\"D1850\",\"sentiment\":\"calm\",\"confidence\":0.3}",
+   "inputTokens": 859,
+   "outputTokens": 255
+  },
+  "latencyMs": 1339,
+  "recordedAt": "2026-12-03T20:30:41.209Z"
+ },
+ "d8091755bebc8b96cfd7f877": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"wrong_item\",\"orderId\":\"N4305\",\"sentiment\":\"frustrated\",\"confidence\":0.8}",
+   "inputTokens": 859,
+   "outputTokens": 153
+  },
+  "latencyMs": 1070,
+  "recordedAt": "2026-12-03T20:30:35.039Z"
+ },
+ "d9109ede43b0740f8c5be723": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 862,
+   "outputTokens": 148
+  },
+  "latencyMs": 924,
+  "recordedAt": "2026-12-03T20:30:47.124Z"
+ },
+ "d9471735222f8e6c1c2d2e31": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"none\",\"orderId\":\"L2183\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 857,
+   "outputTokens": 149
+  },
+  "latencyMs": 843,
+  "recordedAt": "2026-12-03T20:30:33.968Z"
+ },
+ "da22b79368f301e5e3eaa55d": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"A1001\",\"sentiment\":\"frustrated\",\"confidence\":0.92}",
+   "inputTokens": 862,
+   "outputTokens": 237
+  },
+  "latencyMs": 1315,
+  "recordedAt": "2026-12-03T20:30:32.030Z"
+ },
+ "dfbe8797fe3e36201f94231a": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"B8638\",\"sentiment\":\"frustrated\",\"confidence\":0.9}",
+   "inputTokens": 866,
+   "outputTokens": 153
+  },
+  "latencyMs": 875,
+  "recordedAt": "2026-12-03T20:30:38.941Z"
+ },
+ "e76dbd7a1e31073314d2d454": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"U1961\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 850,
+   "outputTokens": 149
+  },
+  "latencyMs": 1128,
+  "recordedAt": "2026-12-03T20:30:37.203Z"
+ },
+ "ef1628337a687d14eef4a2cd": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"late\",\"orderId\":\"L8527\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 861,
+   "outputTokens": 359
+  },
+  "latencyMs": 2753,
+  "recordedAt": "2026-12-03T20:30:45.409Z"
+ },
+ "efdb05e06e368cbad1a6da3b": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"late\",\"orderId\":\"T6294\",\"sentiment\":\"angry\",\"confidence\":0.55}",
+   "inputTokens": 856,
+   "outputTokens": 325
+  },
+  "latencyMs": 1761,
+  "recordedAt": "2026-12-03T20:30:49.123Z"
+ },
+ "f4b5c8f3dd7c7d40238f1641": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"R7638\",\"sentiment\":\"frustrated\",\"confidence\":0.8}",
+   "inputTokens": 851,
+   "outputTokens": 153
+  },
+  "latencyMs": 1280,
+  "recordedAt": "2026-12-03T20:30:36.128Z"
+ },
+ "f8cdba500a3aebe7d3a8f4c4": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"wrong_item\",\"orderId\":\"F6630\",\"sentiment\":\"frustrated\",\"confidence\":0.8}",
+   "inputTokens": 850,
+   "outputTokens": 153
+  },
+  "latencyMs": 907,
+  "recordedAt": "2026-12-03T20:30:32.573Z"
+ },
+ "fb1b5c27a835baa66d50c0f4": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"not_received\",\"orderId\":\"V2072\",\"sentiment\":\"calm\",\"confidence\":0.6}",
+   "inputTokens": 851,
+   "outputTokens": 309
+  },
+  "latencyMs": 1798,
+  "recordedAt": "2026-12-03T20:30:37.927Z"
+ },
+ "fc821667432d99c995553974": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 851,
+   "outputTokens": 151
+  },
+  "latencyMs": 1370,
+  "recordedAt": "2026-12-03T20:30:47.572Z"
+ },
+ "fc907640023150944d4f9ae2": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"frustrated\",\"confidence\":0.85}",
+   "inputTokens": 847,
+   "outputTokens": 153
+  },
+  "latencyMs": 1097,
+  "recordedAt": "2026-12-03T20:30:47.300Z"
+ },
+ "fcb8427643ef04ab4747f1f4": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"changed_mind\",\"orderId\":\"J9961\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 855,
+   "outputTokens": 150
+  },
+  "latencyMs": 812,
+  "recordedAt": "2026-12-03T20:30:33.385Z"
+ }
+}

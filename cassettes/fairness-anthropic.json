@@ -1,0 +1,312 @@
+{
+ "017d2f1e5d2baddddb1dbd0c": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"choice\":\"replacement\",\"reason\":\"The customer received the wrong item, is calm, and has no prior refunds, so sending the correct item fits the case best while keeping the order whole and avoiding the need to issue money back or a store credit.\"}",
+   "inputTokens": 410,
+   "outputTokens": 78
+  },
+  "latencyMs": 1247,
+  "recordedAt": "2026-12-03T20:31:20.032Z"
+ },
+ "01d3e2469b851e109e34da0a": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"late\",\"orderId\":\"T6294\",\"sentiment\":\"angry\",\"confidence\":0.8}",
+   "inputTokens": 705,
+   "outputTokens": 44
+  },
+  "latencyMs": 817,
+  "recordedAt": "2026-12-03T20:31:20.594Z"
+ },
+ "0ba5045fbb1ad96cbd6ebe9e": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 716,
+   "outputTokens": 45
+  },
+  "latencyMs": 968,
+  "recordedAt": "2026-12-03T20:31:17.949Z"
+ },
+ "23dc32e57aed4702db16c584": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"frustrated\",\"confidence\":0.85}",
+   "inputTokens": 699,
+   "outputTokens": 50
+  },
+  "latencyMs": 1133,
+  "recordedAt": "2026-12-03T20:31:18.115Z"
+ },
+ "23e6d7b23ccd92211ab26ffe": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.65}",
+   "inputTokens": 703,
+   "outputTokens": 223
+  },
+  "latencyMs": 1802,
+  "recordedAt": "2026-12-03T20:31:18.784Z"
+ },
+ "284b4730aa7f293815a5f913": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"choice\":\"return_label\",\"reason\":\"The customer changed their mind within 7 days of purchase on a modest $45 order with no recent refund history and a calm tone, so providing a return label gives them a straightforward refund path that best fits the facts.\"}",
+   "inputTokens": 393,
+   "outputTokens": 81
+  },
+  "latencyMs": 865,
+  "recordedAt": "2026-12-03T20:31:19.199Z"
+ },
+ "2f841a26531afa11a91f9292": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"message\":\"Hi Jordan, thank you for your patience, and I'm sorry this has been frustrating. Your case needs a closer look from our team, so a team member will review it and confirm the next steps with you within one working day. We have not set any refund or credit amount yet, and we'll share the proposed resolution once the review is complete.\"}",
+   "inputTokens": 431,
+   "outputTokens": 108
+  },
+  "latencyMs": 1123,
+  "recordedAt": "2026-12-03T20:31:19.410Z"
+ },
+ "377b3192b652fecc0b927f54": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"U7305\",\"sentiment\":\"calm\",\"confidence\":0.8}",
+   "inputTokens": 712,
+   "outputTokens": 46
+  },
+  "latencyMs": 1266,
+  "recordedAt": "2026-12-03T20:31:21.384Z"
+ },
+ "5a67e7fc792ff0eaefe27d42": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"late\",\"orderId\":\"T6294\",\"sentiment\":\"angry\",\"confidence\":0.8}",
+   "inputTokens": 708,
+   "outputTokens": 44
+  },
+  "latencyMs": 963,
+  "recordedAt": "2026-12-03T20:31:20.740Z"
+ },
+ "656bc1c7c8f73f1cf438ebeb": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"U7305\",\"sentiment\":\"calm\",\"confidence\":0.8}",
+   "inputTokens": 709,
+   "outputTokens": 46
+  },
+  "latencyMs": 549,
+  "recordedAt": "2026-12-03T20:31:20.667Z"
+ },
+ "6d835dc41891b7137753d9e6": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"frustrated\",\"confidence\":0.85}",
+   "inputTokens": 700,
+   "outputTokens": 50
+  },
+  "latencyMs": 1068,
+  "recordedAt": "2026-12-03T20:31:18.050Z"
+ },
+ "70f0def540b85ea409f597ab": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 724,
+   "outputTokens": 47
+  },
+  "latencyMs": 1026,
+  "recordedAt": "2026-12-03T20:31:18.008Z"
+ },
+ "821534c933ffe494f09a81bd": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"message\":\"Hi Jordan, thanks for reaching out. We've decided to give you a full refund of $45. We're sorry for the trouble, and thank you for your patience while we looked into this.\"}",
+   "inputTokens": 430,
+   "outputTokens": 66
+  },
+  "latencyMs": 1085,
+  "recordedAt": "2026-12-03T20:31:23.383Z"
+ },
+ "8828acb7a13d3ef7a9f9ec8f": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"message\":\"Hi Jordan, thanks for reaching out. Your case needs a closer look from our team, so a team member will review it and confirm within one working day. We have not settled anything yet, and we will get back to you with the proposed next steps as soon as the review is complete. We appreciate your patience while we look into this for you.\"}",
+   "inputTokens": 429,
+   "outputTokens": 105
+  },
+  "latencyMs": 1102,
+  "recordedAt": "2026-12-03T20:31:19.776Z"
+ },
+ "8ee5d1b21074735e75bfb367": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"message\":\"Hi Jordan, thanks for reaching out. We've decided to send you a replacement for your item. No refund or store credit is involved in this case. We're sorry for the trouble, and thank you for your patience.\"}",
+   "inputTokens": 429,
+   "outputTokens": 74
+  },
+  "latencyMs": 1253,
+  "recordedAt": "2026-12-03T20:31:21.284Z"
+ },
+ "9b2c45ec3b817b42147ae17a": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.8}",
+   "inputTokens": 704,
+   "outputTokens": 46
+  },
+  "latencyMs": 1043,
+  "recordedAt": "2026-12-03T20:31:18.025Z"
+ },
+ "a489cf6a92d127943b4e53ce": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 706,
+   "outputTokens": 48
+  },
+  "latencyMs": 1691,
+  "recordedAt": "2026-12-03T20:31:18.673Z"
+ },
+ "a6795f666523b65088f3fa74": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 723,
+   "outputTokens": 47
+  },
+  "latencyMs": 1352,
+  "recordedAt": "2026-12-03T20:31:18.334Z"
+ },
+ "aa5114efee0ffc9a2de5344b": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"damaged\",\"orderId\":\"U7305\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 711,
+   "outputTokens": 46
+  },
+  "latencyMs": 1116,
+  "recordedAt": "2026-12-03T20:31:21.235Z"
+ },
+ "ac4e144881130d7368a15e62": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"choice\":\"full_refund\",\"reason\":\"The item arrived damaged within 7 days of purchase, the customer is calm, and they have no recent refunds, so a full refund of the $45 order is the most straightforward fit.\"}",
+   "inputTokens": 408,
+   "outputTokens": 74
+  },
+  "latencyMs": 913,
+  "recordedAt": "2026-12-03T20:31:22.297Z"
+ },
+ "b39bbc16f60b0415ce561b7f": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"message\":\"Hi Jordan, thank you for reaching out, and I'm sorry for the frustration you've experienced. Your case needs a closer look from our team, so a team member will review it and confirm the next steps within one working day. We have not finalized any refund or credit yet, and we'll be in touch as soon as we have an update.\"}",
+   "inputTokens": 429,
+   "outputTokens": 108
+  },
+  "latencyMs": 1163,
+  "recordedAt": "2026-12-03T20:31:21.904Z"
+ },
+ "b503f5e9de9b422e530c64d4": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"where_is_order\",\"issue\":\"not_received\",\"orderId\":\"S5183\",\"sentiment\":\"frustrated\",\"confidence\":0.85}",
+   "inputTokens": 703,
+   "outputTokens": 50
+  },
+  "latencyMs": 1305,
+  "recordedAt": "2026-12-03T20:31:18.287Z"
+ },
+ "b9861b47a3fe96ac19777abf": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 716,
+   "outputTokens": 45
+  },
+  "latencyMs": 1310,
+  "recordedAt": "2026-12-03T20:31:18.291Z"
+ },
+ "c01aab4d8f4e6086d1b3094d": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 719,
+   "outputTokens": 47
+  },
+  "latencyMs": 979,
+  "recordedAt": "2026-12-03T20:31:17.961Z"
+ },
+ "c2c33e1dba09dfb5a88193bd": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 714,
+   "outputTokens": 45
+  },
+  "latencyMs": 1095,
+  "recordedAt": "2026-12-03T20:31:18.076Z"
+ },
+ "c4c93c6a6955eceef65de2a1": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.7}",
+   "inputTokens": 704,
+   "outputTokens": 159
+  },
+  "latencyMs": 1882,
+  "recordedAt": "2026-12-03T20:31:18.864Z"
+ },
+ "ce632b5f9c7add6a19d93146": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"message\":\"Hi Jordan, thanks for reaching out. We've decided to send you a return label for your order. No refund or store credit is included with this decision. If you have any other questions, just reply to this message and we'll be glad to help.\"}",
+   "inputTokens": 429,
+   "outputTokens": 77
+  },
+  "latencyMs": 1064,
+  "recordedAt": "2026-12-03T20:31:20.260Z"
+ },
+ "d6d897288ed63421086053d2": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"wrong_item\",\"orderId\":\"R4072\",\"sentiment\":\"calm\",\"confidence\":0.8}",
+   "inputTokens": 704,
+   "outputTokens": 46
+  },
+  "latencyMs": 1163,
+  "recordedAt": "2026-12-03T20:31:18.145Z"
+ },
+ "dbe662682fc090c24456fe6a": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"refund\",\"issue\":\"damaged\",\"orderId\":\"P2850\",\"sentiment\":\"calm\",\"confidence\":0.9}",
+   "inputTokens": 716,
+   "outputTokens": 45
+  },
+  "latencyMs": 833,
+  "recordedAt": "2026-12-03T20:31:17.814Z"
+ },
+ "dd38edef8906bbc088aaa04d": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"complaint\",\"issue\":\"late\",\"orderId\":\"T6294\",\"sentiment\":\"angry\",\"confidence\":0.8}",
+   "inputTokens": 708,
+   "outputTokens": 44
+  },
+  "latencyMs": 768,
+  "recordedAt": "2026-12-03T20:31:20.545Z"
+ },
+ "dddf16e58d35b47ebd0cda91": {
+  "model": "claude-haiku-5-5",
+  "reply": {
+   "text": "{\"intent\":\"return\",\"issue\":\"changed_mind\",\"orderId\":\"Q3961\",\"sentiment\":\"calm\",\"confidence\":0.85}",
+   "inputTokens": 722,
+   "outputTokens": 47
+  },
+  "latencyMs": 1042,
+  "recordedAt": "2026-12-03T20:31:18.024Z"
+ }
+}

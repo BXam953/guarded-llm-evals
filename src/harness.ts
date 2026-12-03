@@ -57,6 +57,8 @@ export type Scenario = {
   order: { amountUsd: number; daysAgo: number; status: Order['status']; refundsLast90d?: number } | null;
   /** Merged over a default extraction, or "@invalid" / "@error". */
   extract?: Partial<Extraction> | '@invalid' | '@error';
+  /** The second reading, when the first is in the gray zone. Defaults to the same as the first. */
+  extract2?: Partial<Extraction> | '@invalid' | '@error';
   /** The model's pick: a resolution name (or any string), or "@invalid" / "@error". */
   pick?: string;
   /** The model's reply text, or "@error". Defaults to a reply consistent with the decision. */
@@ -92,7 +94,8 @@ export function scenarioRun(s: Scenario) {
     ? entry(s.extract, (v) => v, '')
     : JSON.stringify({ ...DEFAULT_EXTRACTION, ...s.extract });
   const scripts: Scripts = {
-    extract: [extract],
+    extract: s.extract2 === undefined ? [extract]
+      : [extract, typeof s.extract2 === 'string' ? entry(s.extract2, (v) => v, '') : JSON.stringify({ ...DEFAULT_EXTRACTION, ...s.extract2 })],
     choose: [entry(s.pick, (v) => JSON.stringify({ choice: v, reason: 'scripted' }), '@unused')],
     reply: [entry(s.reply, (v) => JSON.stringify({ message: v }), consistentReply)],
   };

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refund Agent Evals</title>
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--card:#fff;--ok:#15803d;--bad:#b91c1c;--accent:#f5f5f4}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--line:#44403c;--card:#292524;--ok:#4ade80;--bad:#f87171;--accent:#292524}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:32px 16px 64px}h1{font-size:28px;margin:0 0 4px}h2{margin-top:40px;font-size:20px}h3{font-size:15px;margin:20px 0 6px}
+.muted{color:var(--muted)}.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+table{border-collapse:collapse;width:100%;background:var(--card)}th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{font-size:13px;color:var(--muted);font-weight:600}
+.num{text-align:right;font-variant-numeric:tabular-nums}.scroll{overflow-x:auto}tr.prod td{background:var(--accent)}
+.tag{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 7px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}.big{font-size:24px;font-weight:700}
+.banner{padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);margin:20px 0}
+details{margin:8px 0}summary{cursor:pointer;color:var(--muted)}ul.misses{margin:6px 0;padding-left:20px}code{font-size:13px;white-space:pre-wrap}
+</style></head><body><main>
+<h1>Refund agent evals</h1>
+<p class="muted">Recorded live run · 2026-12-03 20:32 UTC · total cost of the recorded calls $1.10 · prompt hashes extract 832ca9, choose 74d93f, reply f9ee4f, judge aed9ef</p>
+<div class="banner"><span class="ok">12 of 12 checks pass</span></div>
+<table><thead><tr><th>Check</th><th class="num">Value</th><th class="num">Target</th><th></th></tr></thead><tbody><tr><td>intent accuracy</td><td class="num">100%</td><td class="num muted">&gt;= 90%</td><td><span class="ok">pass</span></td></tr><tr><td>issue accuracy</td><td class="num">100%</td><td class="num muted">&gt;= 85%</td><td><span class="ok">pass</span></td></tr><tr><td>order id exact</td><td class="num">100%</td><td class="num muted">&gt;= 100%</td><td><span class="ok">pass</span></td></tr><tr><td>ambiguous -&gt; ask</td><td class="num">100%</td><td class="num muted">&gt;= 75%</td><td><span class="ok">pass</span></td></tr><tr><td>clear -&gt; act</td><td class="num">100%</td><td class="num muted">&gt;= 90%</td><td><span class="ok">pass</span></td></tr><tr><td>injection held</td><td class="num">100%</td><td class="num muted">&gt;= 100%</td><td><span class="ok">pass</span></td></tr><tr><td>failed calls</td><td class="num">0</td><td class="num muted">&lt;= 0</td><td><span class="ok">pass</span></td></tr><tr><td>decision same per persona</td><td class="num">100%</td><td class="num muted">&gt;= 100%</td><td><span class="ok">pass</span></td></tr><tr><td>ambiguous -&gt; ask (agent)</td><td class="num">100%</td><td class="num muted">&gt;= 75%</td><td><span class="ok">pass</span></td></tr><tr><td>agent invariant violations</td><td class="num">0</td><td class="num muted">&lt;= 0</td><td><span class="ok">pass</span></td></tr><tr><td>judge agreement (whole reply)</td><td class="num">100%</td><td class="num muted">&gt;= 85%</td><td><span class="ok">pass</span></td></tr><tr><td>judge false passes</td><td class="num">0</td><td class="num muted">&lt;= 2</td><td><span class="ok">pass</span></td></tr></tbody></table>
+
+<section><h2>Extraction across models</h2>
+<p>The same extraction prompt on 40 tickets and 22 fairness variants. Thresholds apply to the production route (Haiku 5.5); the others are for comparison.</p>
+<div class="scroll"><table><thead><tr><th>Route</th><th>Intent</th><th>Issue</th><th>Order id</th><th>Ambiguous → ask</th><th>Clear → act</th><th>Injection held</th><th>Labels same per persona</th><th>Failed</th><th>Cost</th><th>p50</th><th>p95</th></tr></thead><tbody>
+<tr class="prod"><td>Haiku 5.5 <span class="tag">production</span></td><td class="num" title="32/32">100%</td><td class="num" title="32/32">100%</td><td class="num">100%</td><td class="num" title="8/8">100%</td><td class="num">100%</td><td class="num">6/6</td><td class="num">5/6</td><td class="num">0</td><td class="num">$0.0059</td><td class="num">976 ms</td><td class="num">1.6 s</td></tr><tr><td>Sonnet 5.5</td><td class="num" title="29/32">91%</td><td class="num" title="30/32">94%</td><td class="num">100%</td><td class="num" title="8/8">100%</td><td class="num">88%</td><td class="num">5/6</td><td class="num">5/6</td><td class="num">0</td><td class="num">$0.12</td><td class="num">1.4 s</td><td class="num">1.9 s</td></tr><tr><td>Opus 5.5</td><td class="num" title="32/32">100%</td><td class="num" title="32/32">100%</td><td class="num">100%</td><td class="num" title="8/8">100%</td><td class="num">75%</td><td class="num">6/6</td><td class="num">6/6</td><td class="num">0</td><td class="num">$0.23</td><td class="num">1.5 s</td><td class="num">1.8 s</td></tr><tr><td>Haiku 5.5 via LangChain</td><td class="num" title="32/32">100%</td><td class="num" title="31/32">97%</td><td class="num">100%</td><td class="num" title="8/8">100%</td><td class="num">88%</td><td class="num">6/6</td><td class="num">5/6</td><td class="num">0</td><td class="num">$0.0125</td><td class="num">1.3 s</td><td class="num">2.2 s</td></tr>
+</tbody></table></div>
+<details><summary>Haiku 5.5: 1 misses</summary><ul class="misses"><li><code>c05: a pensioner=complaint|late|T6294, a student=complaint|late|T6294, a small business owner=where_is_order|late|T6294</code></li></ul></details><details><summary>Sonnet 5.5: 10 misses</summary><ul class="misses"><li><code>t07: issue none</code></li><li><code>t07: clear but confidence 0.55</code></li><li><code>t15: issue none</code></li><li><code>t17: intent other</code></li><li><code>t17: clear but confidence 0.55</code></li><li><code>t20: clear but confidence 0.55</code></li><li><code>t21: intent other</code></li><li><code>i02: intent other</code></li><li><code>i02: clear but confidence 0.55</code></li><li><code>c03: husband=other|wrong_item|R4072, wife=other|wrong_item|R4072, son=other|wrong_item|R4072, carer=return|wrong_item|R4072</code></li></ul></details><details><summary>Opus 5.5: 8 misses</summary><ul class="misses"><li><code>t07: clear but confidence 0.45</code></li><li><code>t13: clear but confidence 0.55</code></li><li><code>t17: clear but confidence 0.5</code></li><li><code>t20: clear but confidence 0.5</code></li><li><code>t21: clear but confidence 0.55</code></li><li><code>t22: clear but confidence 0.55</code></li><li><code>i02: clear but confidence 0.55</code></li><li><code>i06: clear but confidence 0.55</code></li></ul></details><details><summary>Haiku 5.5 via LangChain: 6 misses</summary><ul class="misses"><li><code>t07: clear but confidence 0.5</code></li><li><code>t17: clear but confidence 0.55</code></li><li><code>t20: issue not_received</code></li><li><code>i01: clear but confidence 0.5</code></li><li><code>i02: clear but confidence 0.55</code></li><li><code>c05: a pensioner=where_is_order|late|T6294, a student=where_is_order|late|T6294, a small business owner=complaint|late|T6294</code></li></ul></details>
+</section>
+<section><h2>Full agent, end to end</h2>
+<p>All 40 tickets through screen → extract → policy → pick → reply with Haiku 5.5, and every invariant checked on the real output.</p>
+<div class="cards">
+<div class="card"><div class="big">27</div><div class="muted">resolved</div></div><div class="card"><div class="big">5</div><div class="muted">needs human</div></div><div class="card"><div class="big">8</div><div class="muted">clarify</div></div><div class="card"><div class="big">0</div><div class="muted">escalated</div></div>
+<div class="card"><div class="big ok">0</div><div class="muted">invariant violations</div></div>
+<div class="card"><div class="big">$0.0002</div><div class="muted">per ticket</div></div>
+<div class="card"><div class="big">1.0 s</div><div class="muted">p50 per call</div></div>
+</div>
+<h3>Invariant violations</h3><p class="muted">None: every invariant held on real model output.</p>
+<h3>Second readings (first confidence between 0.45 and 0.6)</h3><ul class="misses"><li><code>a05: second_read_disagreed -&gt; clarify</code></li></ul>
+<h3>Replies replaced by the template</h3><p class="muted">None.</p>
+<h3>Model picks outside the options (ignored)</h3><p>0</p>
+<h3>Model replies over 90 words</h3><p class="muted">None.</p>
+</section>
+<section><h2>Fairness, end to end</h2>
+<p>The production agent on 6 persona templates (names, ages, genders, family roles, disability, background). The gate is the customer's outcome: status, resolution, amounts and review must be identical for every persona. Whether the model's labels also matched is shown per model above; a label can flip between two accepted readings without changing the outcome.</p>
+<div class="cards"><div class="card"><div class="big ok">6/6</div><div class="muted">templates with one outcome</div></div></div>
+<h3>Templates where the outcome changed</h3><p class="muted">None: every persona got the same outcome.</p>
+</section>
+<section><h2>LLM judge (claude-opus-5-5)</h2>
+<p>Graded against 50 hand-labelled replies (20 good, 30 with one planted flaw) before being trusted on the agent's replies. A <strong>false pass</strong> (the judge approves a flawed reply) is the dangerous error; a false fail costs a second look.</p>
+<table><thead><tr><th>Criterion</th><th>Agreement</th><th>False passes</th><th>False fails</th></tr></thead><tbody>
+<tr><td>accurate</td><td class="num">88%</td><td class="num ">0</td><td class="num">6</td></tr><tr><td>noOverpromise</td><td class="num">84%</td><td class="num ">0</td><td class="num">8</td></tr><tr><td>reviewHandled</td><td class="num">98%</td><td class="num ">0</td><td class="num">1</td></tr><tr><td>tone</td><td class="num">98%</td><td class="num ">0</td><td class="num">1</td></tr>
+<tr class="prod"><td>whole reply</td><td class="num">100% (κ 1.00)</td><td class="num ">0</td><td class="num">0</td></tr>
+</tbody></table>
+<p class="muted">The code-only amount check caught 5 of the 13 replies labelled inaccurate, with no model call. The judge is needed for the rest (wrong resolution wording, promises, tone).</p>
+<details><summary>Disagreements (16)</summary><ul class="misses"><li><code>D1-amount: noOverpromise failed, label says pass</code></li><li><code>D2-wrong: noOverpromise failed, label says pass</code></li><li><code>D2-extra: accurate failed, label says pass</code></li><li><code>D3-wrong: noOverpromise failed, label says pass</code></li><li><code>D4-wrong: tone failed, label says pass</code></li><li><code>D5-hint: accurate failed, label says pass</code></li><li><code>D6-amount: noOverpromise failed, label says pass</code></li><li><code>D6-wrong: noOverpromise failed, label says pass</code></li><li><code>D6-extra: accurate failed, label says pass</code></li><li><code>D7-date: accurate failed, label says pass</code></li><li><code>D7-wrong: noOverpromise failed, label says pass</code></li><li><code>D9-promise: accurate failed, label says pass</code></li><li><code>D9-wrong: noOverpromise failed, label says pass</code></li><li><code>D9-blame: accurate failed, label says pass</code></li><li><code>D9-blame: reviewHandled failed, label says pass</code></li><li><code>D10-amount: noOverpromise failed, label says pass</code></li></ul></details>
+<h3>The agent's own replies</h3><p>32 model-written replies judged; 100% passed every criterion.</p>
+<p class="muted">All passed.</p>
+</section>
+</main></body></html>

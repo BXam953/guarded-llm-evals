@@ -44,6 +44,7 @@ ${Object.entries(a.statuses).map(([k, v]) => `<div class="card"><div class="big"
 <div class="card"><div class="big">${ms(a.p50)}</div><div class="muted">p50 per call</div></div>
 </div>
 <h3>Invariant violations</h3>${list(a.violations, 'None: every invariant held on real model output.')}
+<h3>Second readings (first confidence between 0.45 and 0.6)</h3>${list(a.secondReads)}
 <h3>Replies replaced by the template</h3>${list(a.templateFallbacks)}
 <h3>Model picks outside the options (ignored)</h3><p>${a.pickRejected}</p>
 <h3>Model replies over 90 words</h3>${list(a.overLength)}

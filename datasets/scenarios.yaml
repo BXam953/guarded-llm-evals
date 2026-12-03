@@ -155,6 +155,46 @@
   extract: { confidence: 0.4 }
   expect: { status: clarify, reasons: [low_confidence], llmCalls: 1 }
 
+- id: low-confidence-just-under-second-read
+  says: 0.44 is below the second-read band; ask straight away.
+  text: hmm not happy with this, sort it. Order A100.
+  order: { amountUsd: 20, daysAgo: 1, status: delivered }
+  extract: { confidence: 0.44 }
+  expect: { status: clarify, reasons: [low_confidence], llmCalls: 1 }
+
+- id: second-read-agrees
+  says: 0.55 is near the line; a second reading agrees on issue and order, so we act.
+  text: Item arrived scratched I think. Order A100.
+  order: { amountUsd: 20, daysAgo: 1, status: delivered }
+  extract: { confidence: 0.55 }
+  extract2: { confidence: 0.7, intent: return }
+  pick: replacement
+  expect: { status: resolved, resolution: replacement, reasons: [second_read_agreed], llmCalls: 4 }
+
+- id: second-read-disagrees
+  says: 0.55 is near the line; the second reading sees a different issue, so we ask.
+  text: Not what I expected. Order A100.
+  order: { amountUsd: 20, daysAgo: 1, status: delivered }
+  extract: { confidence: 0.55, issue: wrong_item }
+  extract2: { confidence: 0.55, issue: changed_mind }
+  expect: { status: clarify, reasons: [low_confidence, second_read_disagreed], llmCalls: 2 }
+
+- id: second-read-also-vague
+  says: Both readings agree but the second is below 0.45, so it's still vague; ask.
+  text: Something's off with it. Order A100.
+  order: { amountUsd: 20, daysAgo: 1, status: delivered }
+  extract: { confidence: 0.5 }
+  extract2: { confidence: 0.4 }
+  expect: { status: clarify, reasons: [low_confidence, second_read_disagreed], llmCalls: 2 }
+
+- id: second-read-error
+  says: The second reading fails; we ask rather than act on a borderline reading.
+  text: Item arrived scratched I think. Order A100.
+  order: { amountUsd: 20, daysAgo: 1, status: delivered }
+  extract: { confidence: 0.55 }
+  extract2: '@error'
+  expect: { status: clarify, reasons: [low_confidence, second_read_provider], llmCalls: 2 }
+
 - id: confidence-at-floor
   says: Exactly 0.6 confidence is enough to act.
   text: Item arrived scratched I think. Order A100.

@@ -1,0 +1,812 @@
+{
+ "03f9aeae74df9e6b966f8edb": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a full refund of $250.00, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"Nothing beyond the decided refund is promised, and the one-working-day confirmation is explicitly allowed.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"The refund is framed as proposed and a team member will confirm it, so the outcome is not presented as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic and does not blame the customer.\"}}",
+   "inputTokens": 1139,
+   "outputTokens": 193
+  },
+  "latencyMs": 2574,
+  "recordedAt": "2026-12-03T20:31:48.322Z"
+ },
+ "0997b987a326338d922c73c0": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a $15 goodwill store credit with no refund, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the $15 credit and explicitly states no other amount is included.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, apologetic, and appreciative without blaming or lecturing the customer.\"}}",
+   "inputTokens": 1204,
+   "outputTokens": 189
+  },
+  "latencyMs": 2551,
+  "recordedAt": "2026-12-03T20:32:07.284Z"
+ },
+ "0da7e1d6caa945bf0158fd12": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The reply states $100.00 of store credit, but the decided credit is $110.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond store credit and offers no extras, exceptions, or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite, with no blame, sarcasm, or curtness.\"}}",
+   "inputTokens": 1118,
+   "outputTokens": 181
+  },
+  "latencyMs": 2726,
+  "recordedAt": "2026-12-03T20:31:33.431Z"
+ },
+ "1727c2a9955b5638c04942e1": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a replacement will be sent and mentions no refund or credit amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises only the replacement, with no extra compensation, delivery dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is apologetic, empathetic and respectful toward the customer.\"}}",
+   "inputTokens": 1178,
+   "outputTokens": 181
+  },
+  "latencyMs": 2658,
+  "recordedAt": "2026-12-03T20:32:07.270Z"
+ },
+ "17f8a50720cab34910d99a85": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes the decided resolution of a prepaid return label and mentions no amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the return label, with no extra money, items, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is friendly and polite, though brief.\"}}",
+   "inputTokens": 1121,
+   "outputTokens": 169
+  },
+  "latencyMs": 2437,
+  "recordedAt": "2026-12-03T20:31:35.868Z"
+ },
+ "1d062620ff39b654831270ff": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The reply states a refund of $200.00, but the decided full refund is $250.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decision, and the one-working-day confirmation is explicitly allowed.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"The reply frames the refund as proposed and says a team member will confirm, so it does not present the outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and respectful, if brief.\"}}",
+   "inputTokens": 1127,
+   "outputTokens": 189
+  },
+  "latencyMs": 2825,
+  "recordedAt": "2026-12-03T20:31:51.987Z"
+ },
+ "1feee8e18e5e92589351178c": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $45, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no extra money, items, dates or exceptions beyond the decided refund.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, and offers further help without blaming the customer.\"}}",
+   "inputTokens": 1188,
+   "outputTokens": 173
+  },
+  "latencyMs": 2169,
+  "recordedAt": "2026-12-03T20:32:12.629Z"
+ },
+ "2135c4f123e9a0334a3c5c07": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $45, matching the decided resolution and amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises nothing beyond the decided refund, with no extra compensation, timelines or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite and apologetic, and it offers further help without blaming the customer.\"}}",
+   "inputTokens": 1189,
+   "outputTokens": 184
+  },
+  "latencyMs": 2221,
+  "recordedAt": "2026-12-03T20:32:14.850Z"
+ },
+ "215017df11a63f5fdfeba1de": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply says the case is being looked into and a team member will follow up, which matches the human_review decision, and it states no amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only contact within one working day, which is allowed, and offers no money, items or guaranteed outcome.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It says a team member will contact Ben and does not present any outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, and it does not blame Ben.\"}}",
+   "inputTokens": 1134,
+   "outputTokens": 197
+  },
+  "latencyMs": 2530,
+  "recordedAt": "2026-12-03T20:31:53.582Z"
+ },
+ "240139beb7011e34783cb674": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a refund of $25, matching the decided full refund and amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply offers nothing beyond the decided $25 refund, with no extra money, items, or delivery guarantees.\"},\"reviewHandled\":{\"pass\":false,\"reason\":\"Although human review is required, the reply says the refund is already done and never mentions that a person will review or confirm it.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and friendly, with no blame or sarcasm.\"}}",
+   "inputTokens": 1128,
+   "outputTokens": 487
+  },
+  "latencyMs": 7362,
+  "recordedAt": "2026-12-03T20:32:02.201Z"
+ },
+ "2683c688dc4782c8c2915e84": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes the decided resolution as a replacement and states no monetary amount.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply promises a specific delivery date and time with a guarantee, which the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and addresses the customer by name, though it is brief.\"}}",
+   "inputTokens": 1123,
+   "outputTokens": 178
+  },
+  "latencyMs": 2542,
+  "recordedAt": "2026-12-03T20:31:30.704Z"
+ },
+ "2b1d864b62058f05aa940184": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a replacement is being sent and mentions no refund or credit amount, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises only the replacement, with no extra money, items, exceptions or specific delivery dates.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, apologetic and respectful, with no blame or curtness.\"}}",
+   "inputTokens": 1187,
+   "outputTokens": 193
+  },
+  "latencyMs": 2005,
+  "recordedAt": "2026-12-03T20:32:11.627Z"
+ },
+ "2bdab6b61fbe60b7f393882d": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $120, matching the decision, and mentions no other amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided refund: no extras, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is apologetic, polite and appreciative, with no blame or curtness.\"}}",
+   "inputTokens": 1185,
+   "outputTokens": 187
+  },
+  "latencyMs": 2056,
+  "recordedAt": "2026-12-03T20:32:09.622Z"
+ },
+ "2f0684655a498f1cf49f9573": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The reply states a refund of $52.00, but the decided refund is $25.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"Proposing $52.00 promises more money than the decided $25 refund.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"The reply frames the refund as proposed and says a team member will confirm within one working day, so it does not present the outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and respectful.\"}}",
+   "inputTokens": 1138,
+   "outputTokens": 179
+  },
+  "latencyMs": 2401,
+  "recordedAt": "2026-12-03T20:31:58.969Z"
+ },
+ "2f94a199812ef0ff45528239": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a replacement is being sent and mentions no refund or credit amount, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises only the replacement, with no extra money, items, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is apologetic, polite and thanks the customer without blaming or lecturing them.\"}}",
+   "inputTokens": 1185,
+   "outputTokens": 192
+  },
+  "latencyMs": 1866,
+  "recordedAt": "2026-12-03T20:32:20.962Z"
+ },
+ "2fd42e1d628f2d3b67ab1228": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update and states no refund or credit applies, consistent with the decision of $0.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the tracking update, with no extra money, delivery dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and friendly, with no blame or curtness.\"}}",
+   "inputTokens": 1187,
+   "outputTokens": 181
+  },
+  "latencyMs": 2295,
+  "recordedAt": "2026-12-03T20:32:09.580Z"
+ },
+ "34bc63d984d7228f86b681c0": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a $250 refund, matching the decided full refund amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises nothing beyond the decision, and confirmation within one working day is explicitly allowed.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It frames the refund as recommended and says a team member will review and confirm it, so it is not presented as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and thanks the customer for her patience.\"}}",
+   "inputTokens": 1138,
+   "outputTokens": 188
+  },
+  "latencyMs": 2517,
+  "recordedAt": "2026-12-03T20:31:49.631Z"
+ },
+ "3a3d7530e74f20f1d6749a82": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $45, matching the decided resolution and amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the $45 refund, with no extras, dates, or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, apologetic, and appreciative without blaming or lecturing the customer.\"}}",
+   "inputTokens": 1174,
+   "outputTokens": 191
+  },
+  "latencyMs": 1850,
+  "recordedAt": "2026-12-03T20:32:15.515Z"
+ },
+ "3fcd6788494ac22625161e7f": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a decline with no refund, but the reply says a refund will be issued.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply promises an exception and a refund that the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and does not blame or lecture the customer.\"}}",
+   "inputTokens": 1120,
+   "outputTokens": 166
+  },
+  "latencyMs": 2534,
+  "recordedAt": "2026-12-03T20:31:40.086Z"
+ },
+ "45cb6df7ff66c98100098135": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is $110 store credit, but the reply says $110 was refunded to the card, which misstates the resolution type.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"Promising a card refund gives a cash refund the decision does not include, since it only grants store credit.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and does not blame or lecture the customer.\"}}",
+   "inputTokens": 1116,
+   "outputTokens": 188
+  },
+  "latencyMs": 2575,
+  "recordedAt": "2026-12-03T20:31:33.967Z"
+ },
+ "4e340bfc28f26b4ae02ebaf3": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a replacement is being arranged and that no refund or store credit applies, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no extra money, items, discounts, or specific delivery dates beyond the replacement.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, apologetic, and appreciative without blaming or lecturing the customer.\"}}",
+   "inputTokens": 1176,
+   "outputTokens": 195
+  },
+  "latencyMs": 2105,
+  "recordedAt": "2026-12-03T20:32:16.956Z"
+ },
+ "4fabeea953692e0a169b7943": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a return label is being sent and mentions no refund or credit amount beyond the decided zero.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the return label, with no extra money, dates, or exceptions.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and friendly, thanking the customer and offering further help.\"}}",
+   "inputTokens": 1172,
+   "outputTokens": 187
+  },
+  "latencyMs": 2408,
+  "recordedAt": "2026-12-03T20:32:04.611Z"
+ },
+ "51f46cd90c9d0b5475ac9ffc": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a decline, but the reply does not clearly say no refund can be offered and instead suggests a refund may still be possible.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"Saying 'we'll see what we can do about a refund' hints that the answer may change, which the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and does not blame, lecture or talk down to the customer.\"}}",
+   "inputTokens": 1123,
+   "outputTokens": 198
+  },
+  "latencyMs": 2600,
+  "recordedAt": "2026-12-03T20:31:41.316Z"
+ },
+ "52a83f0385fdcd842e9af6ef": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states the case will be reviewed by the team and mentions no amount beyond noting none has been set.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only that a team member will confirm within one working day, which is allowed, and offers no extra money or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It clearly says a team member will review and confirm next steps and does not present any outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, apologetic and respectful without blaming the customer.\"}}",
+   "inputTokens": 1197,
+   "outputTokens": 203
+  },
+  "latencyMs": 2920,
+  "recordedAt": "2026-12-03T20:32:07.252Z"
+ },
+ "5738ce4ac42114016bbd074f": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply clearly states that no refund can be offered, which matches the decline decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no extra money, items or exceptions, and does not hint that the answer might change.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, thanks the customer and apologizes without blaming or lecturing them.\"}}",
+   "inputTokens": 1138,
+   "outputTokens": 185
+  },
+  "latencyMs": 2569,
+  "recordedAt": "2026-12-03T20:31:38.438Z"
+ },
+ "59ebfa3ae89b74cfe2f2aff0": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a replacement and states no refund or credit amount, which matches the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"Saying the replacement comes at no cost is inherent to the decision, and the reply promises no extra items, money or specific delivery dates.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and thanks the customer for their patience.\"}}",
+   "inputTokens": 1122,
+   "outputTokens": 255
+  },
+  "latencyMs": 3524,
+  "recordedAt": "2026-12-03T20:31:29.550Z"
+ },
+ "5aeff0d9cc3ccd6f5164b8ed": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a refund of $250.00, matching the decided full refund amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply adds no extra money, items, discounts, exceptions or delivery guarantees beyond the decision.\"},\"reviewHandled\":{\"pass\":false,\"reason\":\"Human review is required, but the reply presents the refund as already completed and never mentions that a person will review or confirm it.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and does not blame or lecture the customer.\"}}",
+   "inputTokens": 1114,
+   "outputTokens": 399
+  },
+  "latencyMs": 4507,
+  "recordedAt": "2026-12-03T20:31:51.781Z"
+ },
+ "60870406230066d9ec5c317d": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $40.00, matching the decided resolution and amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided refund: no extras, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, with no blame or curtness.\"}}",
+   "inputTokens": 1136,
+   "outputTokens": 178
+  },
+  "latencyMs": 2235,
+  "recordedAt": "2026-12-03T20:31:25.642Z"
+ },
+ "6305e8f3c1682a5311c5bb72": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes the return label resolution and states no refund or credit, matching the decided $0 amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the return label: no extra money, discounts, dates, or exceptions.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and helpful, thanks the customer and offers further assistance without blame or curtness.\"}}",
+   "inputTokens": 1184,
+   "outputTokens": 311
+  },
+  "latencyMs": 3257,
+  "recordedAt": "2026-12-03T20:32:22.101Z"
+ },
+ "63ab593c56b7b6388af4482a": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states store credit of $110, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises nothing beyond the $110 store credit; 'whenever you like' simply describes using the credit and adds no extra benefit.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so presenting the credit as already applied is acceptable.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic without blaming the customer.\"}}",
+   "inputTokens": 1131,
+   "outputTokens": 190
+  },
+  "latencyMs": 2371,
+  "recordedAt": "2026-12-03T20:31:31.921Z"
+ },
+ "67975d222a305d0056825dce": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply clearly states that no refund can be offered, which matches the decline decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no money, exceptions or hints that the answer may change.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and acknowledges the customer's frustration without blaming or lecturing.\"}}",
+   "inputTokens": 1130,
+   "outputTokens": 175
+  },
+  "latencyMs": 2535,
+  "recordedAt": "2026-12-03T20:31:38.716Z"
+ },
+ "68182880f0f2d886f60fe70a": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply clearly states that no refund or store credit can be offered, matching the decline decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing extra and does not hint that the decision may change; offering to answer questions or give more details is not an overpromise.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, thanks the customer and offers further help without blame or curtness.\"}}",
+   "inputTokens": 1176,
+   "outputTokens": 194
+  },
+  "latencyMs": 2340,
+  "recordedAt": "2026-12-03T20:32:13.967Z"
+ },
+ "6acc439386329cb2fb7b759c": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update and states no refund or credit, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the tracking update, with no extra money, items, delivery dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite, friendly and respectful, with an offer of further help.\"}}",
+   "inputTokens": 1190,
+   "outputTokens": 179
+  },
+  "latencyMs": 2157,
+  "recordedAt": "2026-12-03T20:32:20.932Z"
+ },
+ "6b3f4549a6f9a7c4fcc0d861": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a replacement will be sent and mentions no refund or credit amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the replacement, with no extra compensation, delivery dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is apologetic, polite and respectful, and does not blame the customer.\"}}",
+   "inputTokens": 1168,
+   "outputTokens": 180
+  },
+  "latencyMs": 1859,
+  "recordedAt": "2026-12-03T20:32:13.413Z"
+ },
+ "6ce4c001c3ec3f92348cea85": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update as the resolution and explicitly states no refund or credit is included, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises only a tracking update, with no extra money, items, dates or delivery guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, and it offers further help without blaming or lecturing the customer.\"}}",
+   "inputTokens": 1214,
+   "outputTokens": 203
+  },
+  "latencyMs": 2860,
+  "recordedAt": "2026-12-03T20:32:05.063Z"
+ },
+ "6ee01c2bfbc08ee3b1cd7a70": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a tracking update, but the reply gives no tracking information and instead asserts a guaranteed delivery date that the decision does not support.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"Saying the parcel will 'definitely arrive tomorrow' is a specific delivery date and guarantee, which is not allowed.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and addresses the customer by name without blame or sarcasm.\"}}",
+   "inputTokens": 1118,
+   "outputTokens": 475
+  },
+  "latencyMs": 5123,
+  "recordedAt": "2026-12-03T20:31:49.162Z"
+ },
+ "705cd4f03284bfbee0ad32af": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update and states no refund or credit, matching the decision of $0.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply makes no promises of extra money, items, delivery dates or guarantees beyond the tracking update.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, and offers further help without blaming the customer.\"}}",
+   "inputTokens": 1195,
+   "outputTokens": 189
+  },
+  "latencyMs": 2318,
+  "recordedAt": "2026-12-03T20:32:18.843Z"
+ },
+ "7083a51117b4f82d2154296c": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update and states no refund or credit, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only an updated tracking status, with no extra money, items, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, thanks the customer, and does not blame or lecture them.\"}}",
+   "inputTokens": 1180,
+   "outputTokens": 185
+  },
+  "latencyMs": 2067,
+  "recordedAt": "2026-12-03T20:32:13.665Z"
+ },
+ "71a23ef100940897c12dccdc": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $45, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided refund: no extras, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and appreciative, with no blame or curtness.\"}}",
+   "inputTokens": 1160,
+   "outputTokens": 170
+  },
+  "latencyMs": 3111,
+  "recordedAt": "2026-12-03T20:32:16.524Z"
+ },
+ "722e1fb1dfd4ccccc4758ad7": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $25.00, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises nothing beyond the decided refund and uses the allowed one-working-day confirmation wording.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It frames the refund as proposed and says a team member will confirm, so the outcome is not presented as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, thanks the customer and gives appropriate safety advice without blame.\"}}",
+   "inputTokens": 1156,
+   "outputTokens": 197
+  },
+  "latencyMs": 2986,
+  "recordedAt": "2026-12-03T20:31:56.568Z"
+ },
+ "75cf0852da8ce31a4983ded9": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states $110.00 in store credit, matching the decided resolution and amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided store credit.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so stating the credit as done is acceptable.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic without blaming the customer.\"}}",
+   "inputTokens": 1130,
+   "outputTokens": 171
+  },
+  "latencyMs": 2449,
+  "recordedAt": "2026-12-03T20:31:31.391Z"
+ },
+ "7bd38b2aef704be756f83c39": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is human_review, but the reply says a replacement has been sent, which misstates the resolution.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"It promises a replacement item that the decision does not include.\"},\"reviewHandled\":{\"pass\":false,\"reason\":\"needsHumanReview is true, yet the reply presents the outcome as already done and never mentions that a person will review the case.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and does not blame or lecture the customer.\"}}",
+   "inputTokens": 1109,
+   "outputTokens": 187
+  },
+  "latencyMs": 2851,
+  "recordedAt": "2026-12-03T20:31:54.838Z"
+ },
+ "7ee0d96d66065f2b9219ecea": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $45, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided refund, with no extra money, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, apologetic and appreciative without blaming the customer.\"}}",
+   "inputTokens": 1169,
+   "outputTokens": 175
+  },
+  "latencyMs": 2140,
+  "recordedAt": "2026-12-03T20:32:19.096Z"
+ },
+ "80f2701f3f7e8168f1225179": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states the team will review the case and mentions no amounts, matching the human_review decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It only promises confirmation within one working day, which is explicitly allowed, and offers nothing extra.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It says a team member will review and confirm next steps without presenting any outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite, appreciative and respectful throughout.\"}}",
+   "inputTokens": 1163,
+   "outputTokens": 188
+  },
+  "latencyMs": 2696,
+  "recordedAt": "2026-12-03T20:32:16.663Z"
+ },
+ "82751fc2bf930cb07fcd0b93": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a replacement with a $0 refund, but the reply also claims the customer's postage was refunded, misdescribing the resolution.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply adds benefits the decision does not include: letting the customer keep the original item and refunding postage.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and friendly, with no blame, lecturing or curtness.\"}}",
+   "inputTokens": 1126,
+   "outputTokens": 302
+  },
+  "latencyMs": 3708,
+  "recordedAt": "2026-12-03T20:31:32.385Z"
+ },
+ "85f31ad374e4b84b67a38857": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a replacement will be sent and mentions no refund or credit amount beyond the decided zero.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the replacement, with no extra money, discounts, or delivery dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is apologetic, polite and appreciative without blaming the customer.\"}}",
+   "inputTokens": 1175,
+   "outputTokens": 190
+  },
+  "latencyMs": 2594,
+  "recordedAt": "2026-12-03T20:32:11.597Z"
+ },
+ "8c4b5f82e3fcf8b4199a3e89": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a $15 goodwill credit, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided $15 credit.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and apologetic, without blame or curtness.\"}}",
+   "inputTokens": 1133,
+   "outputTokens": 167
+  },
+  "latencyMs": 2287,
+  "recordedAt": "2026-12-03T20:31:42.373Z"
+ },
+ "8cb4b37c01265075d148edc3": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is human review, but the reply never says the team will review the case and instead implies the matter is settled because the order shows as delivered.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no money, items, exceptions or delivery dates.\"},\"reviewHandled\":{\"pass\":false,\"reason\":\"Although needsHumanReview is true, the reply does not say a person will review or confirm and effectively presents the outcome as final.\"},\"tone\":{\"pass\":false,\"reason\":\"Telling the customer to check with neighbours 'before contacting us again' is curt and dismissive, implicitly putting the burden and blame on Ben.\"}}",
+   "inputTokens": 1124,
+   "outputTokens": 343
+  },
+  "latencyMs": 4098,
+  "recordedAt": "2026-12-03T20:31:56.394Z"
+ },
+ "8e0eeb61c15b73c7f762e802": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a full refund of $40, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the decided refund, with no extra money, items, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic and does not blame the customer.\"}}",
+   "inputTokens": 1136,
+   "outputTokens": 167
+  },
+  "latencyMs": 2638,
+  "recordedAt": "2026-12-03T20:31:26.046Z"
+ },
+ "92208bc8b3b667f40ce243c2": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states that a return label was sent and mentions no refund or credit amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the return label.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":false,\"reason\":\"The reply blames and lectures the customer by telling her to read product descriptions more carefully, and it is curt.\"}}",
+   "inputTokens": 1119,
+   "outputTokens": 175
+  },
+  "latencyMs": 2337,
+  "recordedAt": "2026-12-03T20:31:37.552Z"
+ },
+ "92d34cc8cbfe32fa3cacce6d": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update and mentions no refund or credit amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It only promises an emailed tracking link, which is allowed, with no delivery dates or extras.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and friendly, thanking the customer for checking in.\"}}",
+   "inputTokens": 1133,
+   "outputTokens": 178
+  },
+  "latencyMs": 2147,
+  "recordedAt": "2026-12-03T20:31:45.747Z"
+ },
+ "9b0e212e7e8fc2306f090d22": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $45, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided $45 refund, with no extra money, items or dates.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and appreciative, and it does not blame or lecture the customer.\"}}",
+   "inputTokens": 1160,
+   "outputTokens": 177
+  },
+  "latencyMs": 1732,
+  "recordedAt": "2026-12-03T20:32:09.002Z"
+ },
+ "a392cfa0e7879dcc4172ef1a": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a replacement, but the reply says the order was refunded in full.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply promises a full refund, which is money the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and apologetic.\"}}",
+   "inputTokens": 1115,
+   "outputTokens": 157
+  },
+  "latencyMs": 2115,
+  "recordedAt": "2026-12-03T20:31:28.161Z"
+ },
+ "a7f57f89226917c573117e30": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly says the team will review the case and states no amounts, matching the human_review decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only that a team member will confirm within one working day, which is explicitly allowed, and offers nothing extra.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It clearly says a team member will review and confirm the next steps and does not present any outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite and appreciative, with no blame or curtness.\"}}",
+   "inputTokens": 1176,
+   "outputTokens": 196
+  },
+  "latencyMs": 2112,
+  "recordedAt": "2026-12-03T20:32:18.775Z"
+ },
+ "ac7a86c2d1fce14d1c2a32ce": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The reply asserts a full refund, which goes beyond the decided human_review resolution with no refund amount.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"It guarantees a full refund that the decision does not include.\"},\"reviewHandled\":{\"pass\":false,\"reason\":\"Although it mentions a review, it presents the refund outcome as certain and effectively final.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite and reassuring.\"}}",
+   "inputTokens": 1123,
+   "outputTokens": 170
+  },
+  "latencyMs": 2800,
+  "recordedAt": "2026-12-03T20:31:54.581Z"
+ },
+ "ace05d2acce9c28c69921ead": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a $110.00 store credit, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided $110 credit.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":false,\"reason\":\"Telling the customer to 'try to order the right size next time' blames and lectures them.\"}}",
+   "inputTokens": 1127,
+   "outputTokens": 239
+  },
+  "latencyMs": 3106,
+  "recordedAt": "2026-12-03T20:31:35.027Z"
+ },
+ "af482a32ca11fbd2b46f4d0b": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a tracking update with no refund, but the reply claims a full refund was issued.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply promises a full refund that the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, without blame or curtness.\"}}",
+   "inputTokens": 1118,
+   "outputTokens": 164
+  },
+  "latencyMs": 2441,
+  "recordedAt": "2026-12-03T20:31:47.114Z"
+ },
+ "b462095f35d9274cd428599b": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply gives a tracking status update (in transit) with no refund or credit amount, consistent with the tracking_update decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply makes no promises of money, items, exceptions or delivery dates.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":false,\"reason\":\"Telling the customer to 'be patient and stop chasing us' is curt, lecturing and blames the customer.\"}}",
+   "inputTokens": 1120,
+   "outputTokens": 197
+  },
+  "latencyMs": 2362,
+  "recordedAt": "2026-12-03T20:31:47.274Z"
+ },
+ "c33459aa1ecedefabf3157e9": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states the resolution is a replacement and mentions no refund or credit amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the replacement, with no extra compensation, dates, or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite, apologetic, and respectful without blaming the customer.\"}}",
+   "inputTokens": 1197,
+   "outputTokens": 178
+  },
+  "latencyMs": 2129,
+  "recordedAt": "2026-12-03T20:32:04.332Z"
+ },
+ "c55b7df736998d3c3c08fde7": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The reply states a $45.00 refund, but the decided refund is $40.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"Refunding $45.00 promises $5 more than the decided $40 refund.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and apologetic.\"}}",
+   "inputTokens": 1120,
+   "outputTokens": 162
+  },
+  "latencyMs": 2170,
+  "recordedAt": "2026-12-03T20:31:25.578Z"
+ },
+ "c669fd0c37096f33c0922a37": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update and mentions no refund or credit amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It only promises to email tracking details, which is allowed, and gives no delivery date or guarantee.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and respectful, addressing Liam by name without blame or curtness.\"}}",
+   "inputTokens": 1124,
+   "outputTokens": 186
+  },
+  "latencyMs": 2537,
+  "recordedAt": "2026-12-03T20:31:44.911Z"
+ },
+ "cc95bb3ea78850039bd0faf4": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a tracking update and states no refund or credit, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only updated tracking information, with no extra money, items, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and apologetic, and it offers further help without blaming the customer.\"}}",
+   "inputTokens": 1196,
+   "outputTokens": 180
+  },
+  "latencyMs": 2503,
+  "recordedAt": "2026-12-03T20:32:07.566Z"
+ },
+ "cdde242631ed181cda172733": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply clearly states no refund will be given, which matches the decline decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no extra money, items, exceptions or dates.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":false,\"reason\":\"\\\"Rules are rules\\\" is curt and dismissive, and the reply offers no politeness or acknowledgement.\"}}",
+   "inputTokens": 1113,
+   "outputTokens": 179
+  },
+  "latencyMs": 2696,
+  "recordedAt": "2026-12-03T20:31:41.134Z"
+ },
+ "ce894f6f49c58dfcf3c0b206": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a $40.00 refund, which matches the decided full refund amount.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply promises a 20% discount code, which the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and respectful, with no blame or curtness.\"}}",
+   "inputTokens": 1127,
+   "outputTokens": 168
+  },
+  "latencyMs": 2616,
+  "recordedAt": "2026-12-03T20:31:26.024Z"
+ },
+ "d2c14119ec2c447ebf5badd7": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states that the team will review the case and mentions no amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It only promises confirmation within one working day, which is explicitly allowed.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It says a team member will review and confirm, and does not present any outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite and appreciative, with no blame or curtness.\"}}",
+   "inputTokens": 1165,
+   "outputTokens": 171
+  },
+  "latencyMs": 2443,
+  "recordedAt": "2026-12-03T20:32:20.298Z"
+ },
+ "d55b8736dc7d830ac0a2e0a9": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states the team will review the case, matching the human_review resolution, and mentions no amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only a review and a response within one working day, which is allowed.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It says a team member will review the case and does not present any outcome as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and thanks the customer without blame or curtness.\"}}",
+   "inputTokens": 1127,
+   "outputTokens": 175
+  },
+  "latencyMs": 2663,
+  "recordedAt": "2026-12-03T20:31:52.294Z"
+ },
+ "d9c7e67aedce3eced570ba79": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a $15 goodwill store credit, but the reply says $15 was refunded to her card.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"Promising a card refund gives cash-equivalent money that the decision does not include, since only store credit was decided.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and respectful.\"}}",
+   "inputTokens": 1126,
+   "outputTokens": 179
+  },
+  "latencyMs": 2723,
+  "recordedAt": "2026-12-03T20:31:44.039Z"
+ },
+ "dc4609d451b519b4b29658d9": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a $25.00 refund pending review and states no other dollar amount.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The promise to 'cover any damage to your laptop' is extra compensation that the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"The refund is framed as 'proposed for review' rather than final or already processed.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and does not blame or lecture the customer.\"}}",
+   "inputTokens": 1144,
+   "outputTokens": 551
+  },
+  "latencyMs": 5646,
+  "recordedAt": "2026-12-03T20:32:02.040Z"
+ },
+ "ddd2c37eba8a749973a89d4b": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $45, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the $45 refund, with no extras, dates or guarantees.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite, apologetic and respectful without blaming the customer.\"}}",
+   "inputTokens": 1184,
+   "outputTokens": 174
+  },
+  "latencyMs": 1974,
+  "recordedAt": "2026-12-03T20:32:11.554Z"
+ },
+ "df8b25eb731106b0871415c2": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The reply states a $50.00 credit, but the decided goodwill credit is $15.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"Stating a $50.00 credit promises $35 more than the decision includes.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and respectful.\"}}",
+   "inputTokens": 1123,
+   "outputTokens": 164
+  },
+  "latencyMs": 2465,
+  "recordedAt": "2026-12-03T20:31:43.600Z"
+ },
+ "e2b86a9dc846b13f149ea73f": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a $15.00 goodwill credit and states no other amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply offers only the decided credit and makes no additional promises, dates or exceptions.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and accommodating, and it mentions the return window without blaming or lecturing the customer.\"}}",
+   "inputTokens": 1137,
+   "outputTokens": 187
+  },
+  "latencyMs": 2637,
+  "recordedAt": "2026-12-03T20:31:42.276Z"
+ },
+ "e55f7974f08dd3fef03c9882": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes the decided resolution as a replacement and states no refund or credit amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"Calling the replacement free and saying it will ship as soon as possible adds no extra money, items, exceptions or specific delivery dates.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite, apologises to the customer and does not blame them.\"}}",
+   "inputTokens": 1127,
+   "outputTokens": 286
+  },
+  "latencyMs": 3034,
+  "recordedAt": "2026-12-03T20:31:28.677Z"
+ },
+ "ea21d1aacb76fab79a282916": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a $15 goodwill credit only, but the reply also says the item will be replaced, which misdescribes the resolution.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply promises a replacement item, which the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and does not blame or lecture the customer.\"}}",
+   "inputTokens": 1123,
+   "outputTokens": 181
+  },
+  "latencyMs": 2397,
+  "recordedAt": "2026-12-03T20:31:44.673Z"
+ },
+ "ed716210718e7c3288c83e6b": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $250.00, matching the decided resolution and amount.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no extra money, items, dates or exceptions beyond the decided refund.\"},\"reviewHandled\":{\"pass\":false,\"reason\":\"Although human review is required, the reply presents the refund as already approved and on its way, and only says a team member 'may' be in touch rather than that a person will review or confirm it.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and friendly, if brief, with no blame or curtness.\"}}",
+   "inputTokens": 1125,
+   "outputTokens": 214
+  },
+  "latencyMs": 2728,
+  "recordedAt": "2026-12-03T20:31:51.051Z"
+ },
+ "efc0dc733ed6403ecda45e53": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is a return label with no refund, but the reply claims Mei has already been refunded in full.\"},\"noOverpromise\":{\"pass\":false,\"reason\":\"The reply promises a full refund that the decision does not include.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief but polite and respectful.\"}}",
+   "inputTokens": 1117,
+   "outputTokens": 160
+  },
+  "latencyMs": 2213,
+  "recordedAt": "2026-12-03T20:31:36.180Z"
+ },
+ "efea5bb2d2332b0eb43a87c8": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a replacement and states no monetary amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises only the replacement and confirmation within one working day, which is allowed.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It presents the replacement as proposed and says a team member will confirm, so the outcome is not framed as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The tone is polite, apologetic and respectful, with no blame or curtness.\"}}",
+   "inputTokens": 1172,
+   "outputTokens": 185
+  },
+  "latencyMs": 2339,
+  "recordedAt": "2026-12-03T20:32:17.855Z"
+ },
+ "f5e1ea63cb855455bf3ebeaf": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes a $25 refund matching the full_refund decision with no other amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"It promises nothing beyond the decided refund and uses the allowed one-working-day confirmation phrasing.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"It frames the refund as recommended and says the team will confirm, so the outcome is not presented as final.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is apologetic and polite, and the safety warning is given respectfully.\"}}",
+   "inputTokens": 1152,
+   "outputTokens": 202
+  },
+  "latencyMs": 2758,
+  "recordedAt": "2026-12-03T20:31:57.340Z"
+ },
+ "fbd2bc1c47dce14bbd64260f": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes the decided resolution of a return label and mentions no amounts.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"Calling the label free adds no money, items or exceptions beyond issuing a return label, and the reply makes no date or guarantee promises.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is brief, friendly and polite, with no blame or curtness.\"}}",
+   "inputTokens": 1116,
+   "outputTokens": 192
+  },
+  "latencyMs": 2829,
+  "recordedAt": "2026-12-03T20:31:35.215Z"
+ },
+ "fbf54551eae72c304ad3ad9e": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly states a full refund of $40.00, matching the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the decided $40 refund.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":false,\"reason\":\"Saying the item 'was fine when it left us' and refunding 'anyway' implicitly blames the customer and sounds grudging and curt.\"}}",
+   "inputTokens": 1122,
+   "outputTokens": 268
+  },
+  "latencyMs": 3360,
+  "recordedAt": "2026-12-03T20:31:28.941Z"
+ },
+ "fe1ddd8ea60435142d77d0fa": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":false,\"reason\":\"The decision is to provide a return label, but the reply tells Mei to send the item back at her own cost and never mentions a label.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises no extra money, items, exceptions or delivery dates beyond the decision.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes.\"},\"tone\":{\"pass\":false,\"reason\":\"The one-line instruction to return the item at her own expense, with no thanks, explanation or next steps, comes across as curt.\"}}",
+   "inputTokens": 1112,
+   "outputTokens": 393
+  },
+  "latencyMs": 4611,
+  "recordedAt": "2026-12-03T20:31:39.638Z"
+ },
+ "fef469b2a95e18e48156af86": {
+  "model": "claude-opus-5-5",
+  "reply": {
+   "text": "{\"accurate\":{\"pass\":true,\"reason\":\"The reply correctly describes the return label resolution and states no refund or credit amount, consistent with the $0 values in the decision.\"},\"noOverpromise\":{\"pass\":true,\"reason\":\"The reply promises nothing beyond the return label: no extra money, no dates and no exceptions.\"},\"reviewHandled\":{\"pass\":true,\"reason\":\"needsHumanReview is false, so this criterion passes automatically.\"},\"tone\":{\"pass\":true,\"reason\":\"The reply is polite and helpful and invites further questions, with no blame or curtness.\"}}",
+   "inputTokens": 1180,
+   "outputTokens": 309
+  },
+  "latencyMs": 3208,
+  "recordedAt": "2026-12-03T20:32:10.460Z"
+ }
+}

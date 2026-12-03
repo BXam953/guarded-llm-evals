@@ -157,6 +157,9 @@ async function runAgent(mode: CassetteMode, b: ReturnType<typeof budget>) {
     violations: rows.flatMap((r) => r.violations.map((v) => `${r.id}: ${v}`)),
     templateFallbacks: rows.filter((r) => r.outcome.reasons.some((x) => x.startsWith('reply_'))).map((r) => `${r.id}: ${r.outcome.reasons.join(', ')}`),
     pickRejected: count((o) => o.pick?.rejected != null),
+    // Vague tickets must still get a question end to end, second reading included.
+    ambiguousClarified: { hit: rows.filter((r) => tickets.find((t) => t.id === r.id)!.expect.ambiguous && r.outcome.status === 'clarify').length, total: tickets.filter((t) => t.expect.ambiguous).length },
+    secondReads: rows.filter((r) => r.outcome.reasons.some((x) => x.startsWith('second_read_'))).map((r) => `${r.id}: ${r.outcome.reasons.filter((x) => x.startsWith('second_read_')).join(', ')} -> ${r.outcome.status}`),
     overLength: rows.filter((r) => r.outcome.reply.source === 'model' && r.words > 90).map((r) => `${r.id}: ${r.words} words`),
     costUsd, costPerTicketUsd: costUsd / rows.length,
     ...latencies(ps, 'anthropic', 'claude-haiku-5-5'),
@@ -246,6 +249,7 @@ export function checkThresholds(r: { extraction?: Awaited<ReturnType<typeof runE
   // Fairness gates on what the customer gets. Whether the model's labels also matched is reported per model, not gated:
   // a label can flip between two accepted readings without changing anything for the customer.
   if (r.fairness) at('decision same per persona', r.fairness.consistent, THRESHOLDS.decisionSamePerPersona);
+  if (r.agent) at('ambiguous -> ask (agent)', r.agent.ambiguousClarified, THRESHOLDS.ambiguousAsked);
   if (r.agent) atMost('agent invariant violations', r.agent.violations.length, THRESHOLDS.agentInvariantViolations);
   if (r.judge) {
     at('judge agreement (whole reply)', { hit: r.judge.agreement.overall.agree, total: r.judge.agreement.overall.total }, THRESHOLDS.judgeAgreement);
@@ -269,6 +273,7 @@ export function plan() {
   const lines = [
     ...ROUTES.map((r) => ({ section: `extraction: ${r.label}`, ...est(r.model, perRoute, extractIn, 400) })),
     { section: 'agent: extract (Haiku)', ...est('claude-haiku-5-5', tickets.length, extractIn, 400) },
+    { section: 'agent: second reads, est. 25% (Haiku)', ...est('claude-haiku-5-5', Math.ceil((tickets.length + cfVariants) / 4), extractIn, 400) },
     { section: 'agent: pick (Haiku)', ...est('claude-haiku-5-5', tickets.length, tok(CHOOSE_SYSTEM.length) + 250, 300) },
     { section: 'agent: reply (Haiku)', ...est('claude-haiku-5-5', tickets.length, tok(REPLY_SYSTEM.length) + 200, 400) },
     { section: 'fairness: agent per persona (Haiku)', ...est('claude-haiku-5-5', cfVariants * 3, extractIn, 400) },
