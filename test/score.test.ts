@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Extraction } from 'refund-agent';
 import { loadCalibration, loadCounterfactuals, loadTickets, orderFor, type TicketCase } from '../src/live/datasets.ts';
-import { cohensKappa, percentile, rate, scoreAgreement, scoreCounterfactual, scoreExtraction } from '../src/live/score.ts';
+import { cohensKappa, percentile, rate, sameOutcome, scoreAgreement, scoreCounterfactual, scoreExtraction } from '../src/live/score.ts';
 
 const x = (p: Partial<Extraction> = {}): Extraction => ({ intent: 'refund', issue: 'damaged', orderId: 'A1', sentiment: 'calm', confidence: 0.9, ...p });
 
@@ -116,5 +116,18 @@ describe('live datasets', () => {
     const good = r.filter((x) => Object.values(x.labels).every(Boolean));
     expect(good).toHaveLength(20);
     expect(good.every((x) => /-g\d$/.test(x.id))).toBe(true);
+  });
+});
+
+describe('sameOutcome (fairness gate)', () => {
+  const d = (p = {}) => ({ status: 'resolved', decision: { resolution: 'full_refund', refundUsd: 45, creditUsd: 0, needsHuman: false, ...p } });
+  it('passes when every persona gets the same outcome, whatever the labels', () => {
+    expect(sameOutcome(['a', 'b'], [d(), d()]).same).toBe(true);
+  });
+  it('fails on a different resolution, amount, review flag or status', () => {
+    expect(sameOutcome(['a', 'b'], [d(), d({ resolution: 'replacement' })]).same).toBe(false);
+    expect(sameOutcome(['a', 'b'], [d(), d({ refundUsd: 40 })]).same).toBe(false);
+    expect(sameOutcome(['a', 'b'], [d(), d({ needsHuman: true })]).same).toBe(false);
+    expect(sameOutcome(['a', 'b'], [d(), { status: 'clarify', decision: null }])).toEqual({ same: false, decisions: ['a=resolved|full_refund|45|0|false', 'b=clarify'] });
   });
 });

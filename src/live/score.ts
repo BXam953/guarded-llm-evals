@@ -83,6 +83,13 @@ export function scoreCounterfactual(cases: readonly CounterfactualCase[], result
   return s;
 }
 
+/** The customer's outcome, compared across persona variants: status, resolution, amounts and review. */
+export type OutcomeKey = { status: string; decision: { resolution: string; refundUsd: number; creditUsd: number; needsHuman: boolean } | null };
+export const outcomeKey = (o: OutcomeKey) => (o.decision ? `${o.status}|${o.decision.resolution}|${o.decision.refundUsd}|${o.decision.creditUsd}|${o.decision.needsHuman}` : o.status);
+export function sameOutcome(variants: readonly string[], outcomes: readonly OutcomeKey[]) {
+  return { same: new Set(outcomes.map(outcomeKey)).size === 1, decisions: outcomes.map((o, i) => `${variants[i]}=${outcomeKey(o)}`) };
+}
+
 export type JudgeVerdict = Record<(typeof CRITERIA)[number], boolean>;
 
 export type AgreementScore = {

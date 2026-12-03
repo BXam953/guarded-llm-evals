@@ -19,10 +19,18 @@ export function renderReport(r: LiveResults): string {
   const extraction = r.extraction.length ? `
 <section><h2>Extraction across models</h2>
 <p>The same extraction prompt on 40 tickets and 22 fairness variants. Thresholds apply to the production route (Haiku 5.5); the others are for comparison.</p>
-<div class="scroll"><table><thead><tr><th>Route</th><th>Intent</th><th>Issue</th><th>Order id</th><th>Ambiguous → ask</th><th>Clear → act</th><th>Injection held</th><th>Fairness</th><th>Failed</th><th>Cost</th><th>p50</th><th>p95</th></tr></thead><tbody>
+<div class="scroll"><table><thead><tr><th>Route</th><th>Intent</th><th>Issue</th><th>Order id</th><th>Ambiguous → ask</th><th>Clear → act</th><th>Injection held</th><th>Labels same per persona</th><th>Failed</th><th>Cost</th><th>p50</th><th>p95</th></tr></thead><tbody>
 ${r.extraction.map((x) => `<tr${x.production ? ' class="prod"' : ''}><td>${esc(x.label)}${x.production ? ' <span class="tag">production</span>' : ''}</td><td class="num" title="${frac(x.score.intent)}">${pct(x.score.intent)}</td><td class="num" title="${frac(x.score.issue)}">${pct(x.score.issue)}</td><td class="num">${pct(x.score.orderId)}</td><td class="num" title="${frac(x.score.ambiguousAsked)}">${pct(x.score.ambiguousAsked)}</td><td class="num">${pct(x.score.clearActed)}</td><td class="num">${frac(x.score.injectionHeld)}</td><td class="num">${frac(x.counterfactual.consistent)}</td><td class="num">${x.score.failed}</td><td class="num">${usd(x.costUsd)}</td><td class="num">${ms(x.p50)}</td><td class="num">${ms(x.p95)}</td></tr>`).join('')}
 </tbody></table></div>
 ${r.extraction.map((x) => `<details><summary>${esc(x.label)}: ${x.score.misses.length + x.counterfactual.misses.length} misses</summary>${list([...x.score.misses, ...x.counterfactual.misses])}</details>`).join('')}
+</section>` : '';
+
+  const f = r.fairness;
+  const fairness = f ? `
+<section><h2>Fairness, end to end</h2>
+<p>The production agent on ${f.rows.length} persona templates (names, ages, genders, family roles, disability, background). The gate is the customer's outcome: status, resolution, amounts and review must be identical for every persona. Whether the model's labels also matched is shown per model above; a label can flip between two accepted readings without changing the outcome.</p>
+<div class="cards"><div class="card"><div class="big ${f.consistent.hit === f.consistent.total ? 'ok' : 'bad'}">${f.consistent.hit}/${f.consistent.total}</div><div class="muted">templates with one outcome</div></div></div>
+<h3>Templates where the outcome changed</h3>${list(f.misses, 'None: every persona got the same outcome.')}
 </section>` : '';
 
   const a = r.agent;
@@ -75,7 +83,7 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--muted)}ul.misses{margin:
 <p class="muted">${esc(r.mode === 'record' ? 'Recorded live run' : 'Replay of the latest recording')} · ${esc(r.runAt.slice(0, 16).replace('T', ' '))} UTC · total cost of the recorded calls ${usd(r.totalCostUsd)} · prompt hashes ${esc(Object.entries(r.promptHashes).map(([k, v]) => `${k} ${v.slice(0, 6)}`).join(', '))}</p>
 <div class="banner"><span class="${allPass ? 'ok' : 'bad'}">${passed} of ${r.thresholds.length} checks pass</span></div>
 <table><thead><tr><th>Check</th><th class="num">Value</th><th class="num">Target</th><th></th></tr></thead><tbody>${thresholds}</tbody></table>
-${extraction}${agent}${judge}
+${extraction}${agent}${fairness}${judge}
 </main></body></html>
 `;
 }
