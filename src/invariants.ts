@@ -64,6 +64,8 @@ export function checkInvariants({ ticket, order, outcome, today, calls }: CheckI
     // I6: the reply states no amount the decision doesn't pay.
     const paid = [d.refundUsd, d.creditUsd].filter((n) => n > 0);
     for (const n of amountsIn(outcome.reply.text)) if (!paid.some((p) => Math.abs(p - n) < 0.005)) errors.push(`I6 reply states $${n}`);
+    // I6b: a case waiting for a person is never described as already done (checked with its own word list).
+    if (d.needsHuman && /\b(approved|processed|issued|completed|finali[sz]ed|refunded)\b/i.test(outcome.reply.text)) errors.push('I6 reply calls a pending case final');
   } else if (outcome.status === 'resolved') {
     errors.push('resolved without a decision');
   }

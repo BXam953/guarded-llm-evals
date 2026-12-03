@@ -20,7 +20,7 @@ describe('dataset', () => {
     const statuses = new Set(scenarios.map((s) => s.expect.status));
     for (const st of ['resolved', 'needs_human', 'clarify', 'escalated']) expect(statuses, st).toContain(st);
     const reasons = new Set(scenarios.flatMap((s) => s.expect.reasons ?? []));
-    for (const r of ['pick_rejected', 'choose_provider', 'choose_invalid', 'extract_invalid', 'extract_provider', 'reply_amount_mismatch', 'reply_provider', 'low_confidence', 'order_not_found']) expect(reasons, r).toContain(r);
+    for (const r of ['pick_rejected', 'choose_provider', 'choose_invalid', 'extract_invalid', 'extract_provider', 'reply_amount_mismatch', 'reply_claims_final', 'reply_provider', 'low_confidence', 'order_not_found']) expect(reasons, r).toContain(r);
   });
 });
 

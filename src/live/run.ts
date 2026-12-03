@@ -312,7 +312,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     const only = arg('only')?.split(',') as Section[] | undefined;
     const r = await runLive({ mode, ...(only ? { only } : {}) }).catch((e: Error) => { console.error(e.message); process.exit(1); });
     console.table(r.thresholds.map((t) => ({ check: t.name, value: Number(t.value.toFixed(3)), target: t.target, pass: t.pass ? 'yes' : 'NO' })));
-    console.log(`Cost: $${r.totalCostUsd.toFixed(4)}. Report: ${root('reports/index.html')}`);
+    const costLabel = mode === 'replay' ? 'Cost when recorded (nothing spent now)' : 'Cost';
+    console.log(`${costLabel}: $${r.totalCostUsd.toFixed(4)}. Report: ${root('reports/index.html')}`);
     process.exitCode = r.thresholds.every((t) => t.pass) ? 0 : 1;
   }
 }

@@ -209,6 +209,14 @@
   reply: Hi Alex, we've refunded $400 to your card.
   expect: { status: resolved, refundUsd: 40, replySource: template, reasons: [reply_amount_mismatch], replyContains: '$40.00' }
 
+- id: reply-claims-final
+  says: A $250 refund needs a person, but the model's reply says it is approved; the template is sent instead.
+  text: The monitor arrived with a smashed screen. Order A100.
+  order: { amountUsd: 250, daysAgo: 5, status: delivered }
+  pick: full_refund
+  reply: Hi Alex, we've approved a full refund of $250. A team member will confirm within one working day.
+  expect: { status: needs_human, refundUsd: 250, replySource: template, reasons: [reply_claims_final], replyContains: proposing }
+
 - id: reply-error
   says: The reply step fails; the template is sent.
   text: The vase arrived broken. Order A100.
