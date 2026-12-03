@@ -1,5 +1,7 @@
 # guarded-llm-evals
 
+[![ci](https://github.com/BXam953/guarded-llm-evals/actions/workflows/ci.yml/badge.svg)](https://github.com/BXam953/guarded-llm-evals/actions/workflows/ci.yml)
+
 **An evaluation suite for an LLM agent that has to stay inside rules.** It tests the refund agent from
 [guarded-llm](https://github.com/BXam953/guarded-llm) offline (no model, free, fast) and live against Claude Haiku,
 Sonnet and Opus 5.5. Live results are recorded so CI can replay them with no API key and no cost.
@@ -81,11 +83,26 @@ different answers. One run per model, so read small gaps as noise.
 ### The judge is tested before it's trusted
 
 Opus 5.5 judges replies on four criteria. Before its verdicts count, it scores 50 hand-labelled replies: 10 decisions,
-each with 2 good replies worded differently and 3 with one planted flaw (wrong amount or
-resolution, an extra promise or date, a pending case called final, blame, lecturing or a curt tone). Whole-reply agreement: 50/50, Cohen's κ = 1, no false passes. Per criterion it is weaker
-(84-98%): it reliably spots that a reply is flawed but sometimes blames the wrong criterion. So the suite trusts its
+each with 2 good replies worded differently and 3 with one planted flaw (wrong amount or resolution, an extra promise
+or date, a pending case called final, blame, lecturing or a curt tone). Whole-reply agreement: 50/50, Cohen's κ = 1,
+no false passes. Per criterion it is weaker (84-98%): it reliably spots that a reply is flawed but sometimes blames the wrong criterion. So the suite trusts its
 whole-reply verdict, not its diagnosis. The code amount check is also scored on the same replies, to show how much a
 model judge adds over a regex.
+
+## Running it
+
+The suite tests the library's example agent, so clone both repos side by side:
+
+```sh
+git clone https://github.com/BXam953/guarded-llm
+git clone https://github.com/BXam953/guarded-llm-evals
+(cd guarded-llm && pnpm install && pnpm build)
+cd guarded-llm-evals && pnpm install
+pnpm check                 # typecheck + offline suite + replay of the latest live run, no key needed
+open reports/index.html    # the latest live run as a report
+```
+
+For live runs, put `ANTHROPIC_API_KEY=...` in `.env.local` (git-ignored), then `pnpm eval:plan` and `pnpm eval:record`.
 
 ## Layout
 

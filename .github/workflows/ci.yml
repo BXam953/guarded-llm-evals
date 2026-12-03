@@ -1,0 +1,33 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      # The suite tests the library's example agent, so both repos sit side by side (package.json links ../guarded-llm).
+      - uses: actions/checkout@v4
+        with:
+          path: guarded-llm-evals
+      - uses: actions/checkout@v4
+        with:
+          repository: BXam953/guarded-llm
+          path: guarded-llm
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: guarded-llm-evals/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: |
+            guarded-llm/pnpm-lock.yaml
+            guarded-llm-evals/pnpm-lock.yaml
+      - name: Build the library
+        working-directory: guarded-llm
+        run: pnpm install --frozen-lockfile && pnpm build
+      - name: Offline suite + replay of the latest live recording (no API key)
+        working-directory: guarded-llm-evals
+        run: pnpm install --frozen-lockfile && pnpm check
