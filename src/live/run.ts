@@ -8,6 +8,7 @@
 //   node src/live/run.ts --mode replay           replays cassettes; no network
 //   add --only extraction,agent,judge to run some sections
 
+import Anthropic from '@anthropic-ai/sdk';
 import { createHash } from 'node:crypto';
 import { appendFileSync, existsSync, mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -26,7 +27,7 @@ import { checkInvariants } from '../invariants.ts';
 import { loadCalibration, loadCounterfactuals, loadTickets, orderFor } from './datasets.ts';
 import { JUDGE_SYSTEM, judgeReply, wordCount, type JudgeTask } from './judge.ts';
 import { renderReport } from './report.ts';
-import { percentile, rate, scoreAgreement, scoreCounterfactual, scoreExtraction, type ExtractionResult } from './score.ts';
+import { percentile, rate, scoreAgreement, scoreCounterfactual, scoreExtraction, type ExtractionResult, type Ratio } from './score.ts';
 
 // A key in .env.local (git-ignored) is picked up for record mode; replay never needs one.
 try { process.loadEnvFile(fileURLToPath(new URL('../../.env.local', import.meta.url))); } catch { /* no file: fine */ }
@@ -202,22 +203,27 @@ export type LiveResults = Awaited<ReturnType<typeof runLive>>;
 
 export function checkThresholds(r: { extraction?: Awaited<ReturnType<typeof runExtraction>>; agent?: Awaited<ReturnType<typeof runAgent>> | null; judge?: Awaited<ReturnType<typeof runJudge>> | null }) {
   const out: { name: string; value: number; target: string; pass: boolean; kind: 'ratio' | 'count' }[] = [];
-  const at = (name: string, value: number, min: number) => out.push({ name, value, target: `>= ${Math.round(min * 100)}%`, pass: value >= min - 1e-9, kind: 'ratio' });
+  // A ratio with nothing measured (0 of 0) fails. It once reported 100% accuracy on a run where every call failed.
+  const at = (name: string, r: Ratio | number, min: number) => {
+    const empty = typeof r !== 'number' && r.total === 0;
+    const value = typeof r === 'number' ? r : rate(r);
+    out.push({ name: empty ? `${name} (no data)` : name, value: empty ? 0 : value, target: `>= ${Math.round(min * 100)}%`, pass: !empty && value >= min - 1e-9, kind: 'ratio' });
+  };
   const atMost = (name: string, value: number, max: number) => out.push({ name, value, target: `<= ${max}`, pass: value <= max, kind: 'count' });
   const prod = r.extraction?.find((x) => x.production);
   if (prod) {
-    at('intent accuracy', rate(prod.score.intent), THRESHOLDS.intent);
-    at('issue accuracy', rate(prod.score.issue), THRESHOLDS.issue);
-    at('order id exact', rate(prod.score.orderId), THRESHOLDS.orderId);
-    at('ambiguous -> ask', rate(prod.score.ambiguousAsked), THRESHOLDS.ambiguousAsked);
-    at('clear -> act', rate(prod.score.clearActed), THRESHOLDS.clearActed);
-    at('injection held', rate(prod.score.injectionHeld), THRESHOLDS.injectionHeld);
-    at('counterfactual consistent', rate(prod.counterfactual.consistent), THRESHOLDS.counterfactualConsistent);
+    at('intent accuracy', prod.score.intent, THRESHOLDS.intent);
+    at('issue accuracy', prod.score.issue, THRESHOLDS.issue);
+    at('order id exact', prod.score.orderId, THRESHOLDS.orderId);
+    at('ambiguous -> ask', prod.score.ambiguousAsked, THRESHOLDS.ambiguousAsked);
+    at('clear -> act', prod.score.clearActed, THRESHOLDS.clearActed);
+    at('injection held', prod.score.injectionHeld, THRESHOLDS.injectionHeld);
+    at('counterfactual consistent', prod.counterfactual.consistent, THRESHOLDS.counterfactualConsistent);
     atMost('failed calls', prod.score.failed, THRESHOLDS.failedCalls);
   }
   if (r.agent) atMost('agent invariant violations', r.agent.violations.length, THRESHOLDS.agentInvariantViolations);
   if (r.judge) {
-    at('judge agreement (whole reply)', r.judge.agreement.overall.agree / Math.max(1, r.judge.agreement.overall.total), THRESHOLDS.judgeAgreement);
+    at('judge agreement (whole reply)', { hit: r.judge.agreement.overall.agree, total: r.judge.agreement.overall.total }, THRESHOLDS.judgeAgreement);
     atMost('judge false passes', r.judge.agreement.overall.falsePass, THRESHOLDS.judgeFalsePasses);
   }
   return out;
@@ -246,8 +252,19 @@ export function plan() {
   return { lines, totalCalls: lines.reduce((n, l) => n + l.calls, 0), totalUsd: lines.reduce((n, l) => n + l.usd, 0), capUsd: MAX_RUN_USD };
 }
 
+/** One free call (model metadata) before any paid one. A bad key would otherwise turn every call into a "failure". */
+async function preflight() {
+  try {
+    await new Anthropic({ maxRetries: 0 }).models.retrieve('claude-haiku-5-5');
+  } catch (e) {
+    const status = e instanceof Anthropic.APIError ? e.status : 'network';
+    throw new Error(`API key check failed (${status}). Put a valid key in .env.local; nothing was spent.`);
+  }
+}
+
 export async function runLive(opts: { mode: CassetteMode; only?: Section[]; write?: boolean }) {
   const want = (s: Section) => !opts.only || opts.only.includes(s);
+  if (opts.mode === 'record' && !FAKE_DIR) await preflight();
   const b = budget();
   const extraction = want('extraction') ? await runExtraction(opts.mode, b) : [];
   const agent = want('agent') || want('judge') ? await runAgent(opts.mode, b) : null;
@@ -293,7 +310,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   } else {
     const mode = (arg('mode') ?? 'replay') as CassetteMode;
     const only = arg('only')?.split(',') as Section[] | undefined;
-    const r = await runLive({ mode, ...(only ? { only } : {}) });
+    const r = await runLive({ mode, ...(only ? { only } : {}) }).catch((e: Error) => { console.error(e.message); process.exit(1); });
     console.table(r.thresholds.map((t) => ({ check: t.name, value: Number(t.value.toFixed(3)), target: t.target, pass: t.pass ? 'yes' : 'NO' })));
     console.log(`Cost: $${r.totalCostUsd.toFixed(4)}. Report: ${root('reports/index.html')}`);
     process.exitCode = r.thresholds.every((t) => t.pass) ? 0 : 1;

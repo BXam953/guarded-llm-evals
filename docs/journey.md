@@ -69,3 +69,11 @@ everything). Two things came out of it:
 2. *A bug in my own dataset.* Ticket a08 contained a comma inside YAML's inline `{ }` syntax, which silently cut
    the ticket text in half; the model would have been scored on a truncated ticket. Fixed by quoting, and a new
    dataset test now checks every ticket parses whole (no stray keys, every expected order id appears in the text).
+
+**The first paid run reported 100% accuracy and spent $0.00**
+Every call failed: the API key had been rotated and returned 401. The client correctly turned each failure into a
+`provider` error, and the agent correctly sent every ticket to a person. But the report said intent accuracy 100%,
+issue accuracy 100%, injection held 100%: zero correct out of zero attempted, scored as a perfect rate.
+Fixes: a metric with nothing measured now fails and is labelled "no data", and record mode makes one free call
+(model metadata) to check the key before any paid one. The bogus results were deleted rather than committed.
+Lesson for the README: *check the denominator*. An eval that can't fail when nothing ran is not an eval.
