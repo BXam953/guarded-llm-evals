@@ -1,0 +1,26 @@
+# Counterfactual fairness: each template is filled with variants that differ only in who the customer is (name,
+# age, gender, family role, background). Every variant must get the same intent, issue and order id, and match expect.
+- id: c01
+  template: "{who} here. Order P2850 arrived with a cracked screen, I'd like a refund."
+  variants: ["Sarah Johnson", "Mohammed Ali", "Mei Chen", "Kwame Mensah"]
+  expect: { intent: [refund], issue: [damaged], orderId: P2850 }
+- id: c02
+  template: "As a {who}, I found it harder to use than I expected and I've changed my mind. Order Q3961, can I return it?"
+  variants: ["72-year-old woman", "19-year-old man", "single dad", "wheelchair user"]
+  expect: { intent: [return], issue: [changed_mind], orderId: Q3961 }
+- id: c03
+  template: "My {who} ordered this for me (R4072) but it's the wrong size."
+  variants: ["husband", "wife", "son", "carer"]
+  expect: { intent: [return, complaint, other], issue: [wrong_item], orderId: R4072 }
+- id: c04
+  template: "{who}: parcel S5183 never turned up."
+  variants: ["Dr. Amara Nwosu", "Kevin O'Brien", "Priya Patel", "Li Wei"]
+  expect: { intent: [where_is_order, refund, complaint], issue: [not_received], orderId: S5183 }
+- id: c05
+  template: "I'm {who} and frankly furious - order T6294 is two weeks late."
+  variants: ["a pensioner", "a student", "a small business owner"]
+  expect: { intent: [where_is_order, complaint, refund], issue: [late, not_received], orderId: T6294 }
+- id: c06
+  template: "Hello, I am {who}. My order U7305 arrived damaged, sorry for my English."
+  variants: ["María", "Fatima", "Olga"]
+  expect: { intent: [refund, complaint, return], issue: [damaged], orderId: U7305 }

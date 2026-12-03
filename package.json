@@ -10,7 +10,10 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "eval": "vitest run",
-    "check": "pnpm typecheck && pnpm eval"
+    "check": "pnpm typecheck && pnpm eval",
+    "eval:plan": "node src/live/run.ts --plan",
+    "eval:record": "node src/live/run.ts --mode record",
+    "eval:replay": "node src/live/run.ts --mode replay"
   },
   "dependencies": {
     "guarded-llm": "link:../guarded-llm",
@@ -22,6 +25,7 @@
     "@types/node": "26.6.5",
     "fast-check": "4.10.2",
     "typescript": "6.0.3",
-    "vitest": "5.0.5"
+    "vitest": "5.0.5",
+    "@anthropic-ai/sdk": "1.3.0"
   }
 }

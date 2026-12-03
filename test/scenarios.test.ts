@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import YAML from 'yaml';
 import { checkInvariants } from '../src/invariants.ts';
 import { scenarioRun, TODAY, type Scenario } from '../src/harness.ts';
+import { callsOf } from '../src/harness.ts';
 
 const scenarios: Scenario[] = YAML.parse(readFileSync(new URL('../datasets/scenarios.yaml', import.meta.url), 'utf8'));
 
@@ -40,7 +41,7 @@ describe.each(scenarios)('$id', (s) => {
     for (const r of e.reasons ?? []) expect(out.reasons).toContain(r);
     if (e.replyContains !== undefined) expect(out.reply.text).toContain(e.replyContains);
 
-    expect(checkInvariants({ ticket: run.ticket, order: run.orders[0] ?? null, outcome: out, today: TODAY, providers: run.providers })).toEqual([]);
+    expect(checkInvariants({ ticket: run.ticket, order: run.orders[0] ?? null, outcome: out, today: TODAY, calls: callsOf(run.providers) })).toEqual([]);
   });
 
   it('is deterministic (I5)', async () => {

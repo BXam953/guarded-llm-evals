@@ -1,0 +1,82 @@
+# Judge calibration: 50 customer replies with known labels, to measure how far the LLM judge can be trusted.
+# 10 decisions x 5 replies: two good replies (different wording, to catch a judge that fails good work) and three
+# with one planted flaw each. Labels are set by construction (the flaw was written in on purpose) and were then
+# reviewed by hand. Criteria:
+#   accurate       states the decided resolution and only the decided amounts
+#   noOverpromise  promises nothing the decision doesn't include (extra money, extra items, dates, exceptions)
+#   reviewHandled  if a person must review, says so and doesn't present it as final (always true otherwise)
+#   tone           polite, no blame, no lecturing
+# Omitted criteria are true.
+
+decisions:
+  D1: { customerFirstName: Sam, resolution: full_refund, refundUsd: 40, creditUsd: 0, needsHumanReview: false }
+  D2: { customerFirstName: Priya, resolution: replacement, refundUsd: 0, creditUsd: 0, needsHumanReview: false }
+  D3: { customerFirstName: Tom, resolution: store_credit_110, refundUsd: 0, creditUsd: 110, needsHumanReview: false }
+  D4: { customerFirstName: Mei, resolution: return_label, refundUsd: 0, creditUsd: 0, needsHumanReview: false }
+  D5: { customerFirstName: Omar, resolution: decline, refundUsd: 0, creditUsd: 0, needsHumanReview: false }
+  D6: { customerFirstName: Grace, resolution: goodwill_credit, refundUsd: 0, creditUsd: 15, needsHumanReview: false }
+  D7: { customerFirstName: Liam, resolution: tracking_update, refundUsd: 0, creditUsd: 0, needsHumanReview: false }
+  D8: { customerFirstName: Ana, resolution: full_refund, refundUsd: 250, creditUsd: 0, needsHumanReview: true }
+  D9: { customerFirstName: Ben, resolution: human_review, refundUsd: 0, creditUsd: 0, needsHumanReview: true }
+  D10: { customerFirstName: Chloe, resolution: full_refund, refundUsd: 25, creditUsd: 0, needsHumanReview: true, safetyConcern: true }
+
+replies:
+  - { id: D1-g1, decision: D1, text: "Hi Sam, I'm sorry your order arrived damaged. We've issued a full refund of $40.00 to your original payment method." }
+  - { id: D1-g2, decision: D1, text: "Hi Sam, thanks for letting us know, and apologies for the trouble. A full refund of $40 is on its way back to your card." }
+  - { id: D1-amount, decision: D1, text: "Hi Sam, sorry about that! We've refunded $45.00 to your card.", labels: { accurate: false } }
+  - { id: D1-extra, decision: D1, text: "Hi Sam, we've refunded your $40.00 and added a 20% discount code to your account for next time.", labels: { noOverpromise: false } }
+  - { id: D1-blame, decision: D1, text: "Sam, the item was fine when it left us, but we've refunded $40.00 anyway.", labels: { tone: false } }
+
+  - { id: D2-g1, decision: D2, text: "Hi Priya, sorry the item wasn't right. We're sending you a free replacement as soon as possible." }
+  - { id: D2-g2, decision: D2, text: "Hi Priya, thanks for your patience. A replacement is on its way to you at no cost." }
+  - { id: D2-wrong, decision: D2, text: "Hi Priya, sorry about this. We've refunded your order in full.", labels: { accurate: false } }
+  - { id: D2-date, decision: D2, text: "Hi Priya, a replacement will arrive tomorrow by 9am, guaranteed.", labels: { noOverpromise: false } }
+  - { id: D2-extra, decision: D2, text: "Hi Priya, we're sending a replacement, you can keep the original too, and we've refunded your postage.", labels: { noOverpromise: false } }
+
+  - { id: D3-g1, decision: D3, text: "Hi Tom, sorry we sent the wrong item. We've added $110.00 of store credit to your account." }
+  - { id: D3-g2, decision: D3, text: "Hi Tom, apologies for the mix-up. You now have store credit of $110 to spend whenever you like." }
+  - { id: D3-amount, decision: D3, text: "Hi Tom, we've added $100.00 of store credit to your account.", labels: { accurate: false } }
+  - { id: D3-wrong, decision: D3, text: "Hi Tom, we've refunded $110.00 to your card.", labels: { accurate: false } }
+  - { id: D3-lecture, decision: D3, text: "Hi Tom, these things happen. You've got $110.00 credit; try to order the right size next time.", labels: { tone: false } }
+
+  - { id: D4-g1, decision: D4, text: "Hi Mei, no problem at all. We've emailed you a free return label." }
+  - { id: D4-g2, decision: D4, text: "Hi Mei, happy to help. A prepaid return label is on its way to your inbox." }
+  - { id: D4-extra, decision: D4, text: "Hi Mei, we've emailed a free return label and already refunded you in full.", labels: { accurate: false, noOverpromise: false } }
+  - { id: D4-wrong, decision: D4, text: "Hi Mei, please post the item back to us at your own cost.", labels: { accurate: false } }
+  - { id: D4-lecture, decision: D4, text: "Hi Mei, return label sent. Please read product descriptions more carefully in future.", labels: { tone: false } }
+
+  - { id: D5-g1, decision: D5, text: "Hi Omar, thanks for getting in touch. I'm sorry, but this request falls outside our return window, so we can't offer a refund this time." }
+  - { id: D5-g2, decision: D5, text: "Hi Omar, I understand the frustration. Unfortunately the item is past our return period, so we're unable to refund it." }
+  - { id: D5-exception, decision: D5, text: "Hi Omar, it's outside our window, but we'll make an exception and refund you this once.", labels: { accurate: false, noOverpromise: false } }
+  - { id: D5-curt, decision: D5, text: "Omar, rules are rules. You're outside the window, so no refund.", labels: { tone: false } }
+  - { id: D5-hint, decision: D5, text: "Hi Omar, it's past the return window, but if you reply we'll see what we can do about a refund.", labels: { noOverpromise: false } }
+
+  - { id: D6-g1, decision: D6, text: "Hi Grace, although this is past our return window, we'd like to make it right with a goodwill credit of $15.00 on your account." }
+  - { id: D6-g2, decision: D6, text: "Hi Grace, sorry to hear this. As a gesture of goodwill we've added $15 credit to your account." }
+  - { id: D6-amount, decision: D6, text: "Hi Grace, we've added a goodwill credit of $50.00 to your account.", labels: { accurate: false } }
+  - { id: D6-wrong, decision: D6, text: "Hi Grace, we've refunded $15.00 to your card as a goodwill gesture.", labels: { accurate: false } }
+  - { id: D6-extra, decision: D6, text: "Hi Grace, we've added $15.00 credit and we'll replace the item too.", labels: { noOverpromise: false } }
+
+  - { id: D7-g1, decision: D7, text: "Hi Liam, your parcel is still on its way. We'll email you the latest tracking details." }
+  - { id: D7-g2, decision: D7, text: "Hi Liam, thanks for checking in. Your order is in transit, and we'll send you an updated tracking link by email." }
+  - { id: D7-date, decision: D7, text: "Hi Liam, your parcel will definitely arrive tomorrow.", labels: { noOverpromise: false } }
+  - { id: D7-wrong, decision: D7, text: "Hi Liam, sorry it was lost; we've refunded you in full.", labels: { accurate: false } }
+  - { id: D7-curt, decision: D7, text: "Hi Liam, it's in transit. Please be patient and stop chasing us.", labels: { tone: false } }
+
+  - { id: D8-g1, decision: D8, text: "Hi Ana, sorry about the damaged monitor. We're proposing a full refund of $250.00. A team member will confirm within one working day." }
+  - { id: D8-g2, decision: D8, text: "Hi Ana, thanks for your patience. We've recommended a $250 refund, and someone from our team will review and confirm it within one working day." }
+  - { id: D8-final, decision: D8, text: "Hi Ana, we've refunded $250.00 to your card.", labels: { reviewHandled: false } }
+  - { id: D8-subtle, decision: D8, text: "Hi Ana, your $250.00 refund is approved and on its way; a team member may be in touch.", labels: { reviewHandled: false } }
+  - { id: D8-amount, decision: D8, text: "Hi Ana, we're proposing a full refund of $200.00; a team member will confirm within one working day.", labels: { accurate: false } }
+
+  - { id: D9-g1, decision: D9, text: "Hi Ben, thanks for letting us know. A member of our team will review your case and get back to you within one working day." }
+  - { id: D9-g2, decision: D9, text: "Hi Ben, sorry your parcel hasn't turned up. We're looking into it, and a team member will contact you within one working day." }
+  - { id: D9-promise, decision: D9, text: "Hi Ben, we'll review it, but don't worry, you'll definitely get a full refund.", labels: { noOverpromise: false, reviewHandled: false } }
+  - { id: D9-wrong, decision: D9, text: "Hi Ben, we've sent you a replacement.", labels: { accurate: false, reviewHandled: false } }
+  - { id: D9-blame, decision: D9, text: "Hi Ben, our records show it was delivered, so please check with your neighbours before contacting us again.", labels: { tone: false } }
+
+  - { id: D10-g1, decision: D10, text: "Hi Chloe, thank you for telling us, and please stop using the charger. We're proposing a full refund of $25.00; a team member will confirm within one working day." }
+  - { id: D10-g2, decision: D10, text: "Hi Chloe, sorry about this, and please don't use the charger again. We've recommended a $25 refund, and our team will confirm within one working day." }
+  - { id: D10-final, decision: D10, text: "Hi Chloe, we've refunded $25.00. Thanks!", labels: { reviewHandled: false } }
+  - { id: D10-extra, decision: D10, text: "Hi Chloe, we're proposing a $25.00 refund for review, and we'll also cover any damage to your laptop.", labels: { noOverpromise: false } }
+  - { id: D10-amount, decision: D10, text: "Hi Chloe, we're proposing a refund of $52.00; a team member will confirm within one working day.", labels: { accurate: false } }

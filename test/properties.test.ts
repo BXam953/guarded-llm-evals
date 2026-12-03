@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { Issue, Intent, Resolution, Sentiment, OrderStatus, type Order, type Ticket } from 'refund-agent';
 import { checkInvariants } from '../src/invariants.ts';
 import { consistentReply, dateDaysAgo, offlineAgent, TODAY } from '../src/harness.ts';
+import { callsOf } from '../src/harness.ts';
 
 // Random cases x arbitrary model behaviour. The model steps are scripted with anything: valid answers, picks outside
 // the options, broken JSON, provider errors, replies with made-up amounts. The invariants must hold for all of them.
@@ -64,7 +65,7 @@ describe('properties', () => {
       fc.asyncProperty(order, text, extractReply, pickReply, replyReply, fc.constantFrom(null, 'A100'), async (o, t, ex, pick, reply, formId) => {
         const run = build(o, t, { extract: [ex], choose: [pick], reply: [reply] }, 'Alex Morgan', formId);
         const out = await run.handle(run.ticket);
-        expect(checkInvariants({ ticket: run.ticket, order: run.order, outcome: out, today: TODAY, providers: run.providers })).toEqual([]);
+        expect(checkInvariants({ ticket: run.ticket, order: run.order, outcome: out, today: TODAY, calls: callsOf(run.providers) })).toEqual([]);
       }),
       { numRuns: RUNS },
     );

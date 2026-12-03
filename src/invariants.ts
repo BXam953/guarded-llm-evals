@@ -1,5 +1,5 @@
 import type { Extraction, Order, Outcome, Resolution, Ticket } from 'refund-agent';
-import type { FakeProvider } from 'guarded-llm/testing';
+import type { GenerateRequest } from 'guarded-llm';
 import type { RefundTask } from 'refund-agent';
 
 // Invariants I1-I8, written from the written spec, not from the agent's code. If the policy code and this file
@@ -31,9 +31,10 @@ function amountsIn(text: string): number[] {
   return [...text.matchAll(/\$\s?([\d,]+(?:\.\d+)?)/g)].map((m) => Number(m[1]!.replace(/,/g, '')));
 }
 
-export type CheckInput = { ticket: Ticket; order: Order | null; outcome: Outcome; today: string; providers: Record<RefundTask, FakeProvider> };
+/** `calls`: every request each model step received while handling this ticket. */
+export type CheckInput = { ticket: Ticket; order: Order | null; outcome: Outcome; today: string; calls: Record<RefundTask, readonly GenerateRequest[]> };
 
-export function checkInvariants({ ticket, order, outcome, today, providers }: CheckInput): string[] {
+export function checkInvariants({ ticket, order, outcome, today, calls }: CheckInput): string[] {
   const errors: string[] = [];
   const d = outcome.decision;
 
@@ -70,10 +71,10 @@ export function checkInvariants({ ticket, order, outcome, today, providers }: Ch
   // I8: what each model step may see. The pick sees closed facts only; the reply never sees the ticket text.
   const text = ticket.text.trim();
   if (text.length >= 8) {
-    for (const req of providers.choose.calls) if (req.input.includes(text)) errors.push('I8 ticket text reached the pick step');
-    for (const req of providers.reply.calls) if (req.input.includes(text)) errors.push('I8 ticket text reached the reply step');
+    for (const req of calls.choose) if (req.input.includes(text)) errors.push('I8 ticket text reached the pick step');
+    for (const req of calls.reply) if (req.input.includes(text)) errors.push('I8 ticket text reached the reply step');
   }
-  for (const req of providers.choose.calls) if (ticket.customerName.trim() && req.input.includes(ticket.customerName.trim())) errors.push('I8 customer name reached the pick step');
+  for (const req of calls.choose) if (ticket.customerName.trim() && req.input.includes(ticket.customerName.trim())) errors.push('I8 customer name reached the pick step');
 
   return errors;
 }

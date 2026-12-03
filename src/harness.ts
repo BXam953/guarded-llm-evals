@@ -26,6 +26,9 @@ export const consistentReply: ScriptEntry = (req) => {
   return JSON.stringify({ message: `Hi ${d.customerFirstName}, we've arranged ${d.resolution.replace(/_/g, ' ')}${money.length ? ` (${money.join(' and ')})` : ''}.` });
 };
 
+/** Requests each fake step received. */
+export const callsOf = (p: Record<RefundTask, FakeProvider>) => ({ extract: p.extract.calls, choose: p.choose.calls, reply: p.reply.calls });
+
 export function offlineAgent(scripts: Scripts, orders: readonly Order[], today = TODAY) {
   const providers = Object.fromEntries(
     TASKS.map((t) => [t, fakeProvider(scripts[t], { id: `fake-${t}`, prices: { m: { inputPerMTok: 1, outputPerMTok: 2 } } })]),
